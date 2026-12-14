@@ -423,6 +423,13 @@ window.TRAINING_CONFIG = {
       "id": "leidinggevenden",
       "titel": "Leidinggevenden",
       "doelgroep": "Voor leidinggevenden",
+      "links": [
+        {
+          "titel": "Open de InSite-testomgeving",
+          "url": "https://36410.insitetest.afas.online/test1/",
+          "toelichting": "Hier voer je de opdrachten uit."
+        }
+      ],
       "concept": false,
       "sessies": [
         {
