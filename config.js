@@ -163,24 +163,23 @@ window.TRAINING_CONFIG = {
       "onderdelen": [
         {
           "id": "ho1",
-          "titel": "Opdracht 1 · Onboarden via het sollicitantenportal",
-          "intro": "Proces: instroom. Doel: een nieuwe vaste medewerker van sollicitant tot medewerker in Profit brengen, en zien welke taken HR onderweg krijgt. De stagiair doen we daarna als variant.",
+          "titel": "Opdracht 1 · Onboarden (plenair)",
+          "intro": "Proces: instroom. Doel: samen een nieuwe vaste medewerker onboarden, van de start in InSite tot medewerker in Profit, en zien welke taken HR onderweg krijgt. De trainer doet het voor; het sollicitantendeel doorlopen we één keer samen.",
           "punten": [
-            "Testgegevens: een nieuwe medewerker die je zelf verzint, bij een werkgever naar keuze",
-            "Stap 1: start in InSite het profiel Onboarden vaste medewerker en vul de basisgegevens in",
-            "Stap 2: doorloop als sollicitant het sollicitantenportal via de uitnodiging en lever BSN, ID-bewijs en IBAN aan",
-            "Stap 3: beoordeel als HR-admin de persoonlijke gegevens en voer de controle identiteitsverificatie uit",
-            "Stap 4: controleer dat de contactpersoon in noodgevallen en de verklaring loonheffing automatisch zijn goedgekeurd",
-            "Stap 5: de trainer keurt goed als CFO; volg daarna het maken en ondertekenen van de arbeidsovereenkomst",
-            "Stap 6: controleer in Profit het contract, de functie, het rooster en het salaris",
-            "Variant stagiair: start het profiel Onboarden stagiair en bespreek wat er anders gaat dan bij een vaste medewerker",
+            "Testgegevens: een nieuwe medewerker die de trainer verzint, bij een werkgever naar keuze",
+            "Stap 1: de trainer start in InSite het profiel Onboarden vaste medewerker en vult de basisgegevens in",
+            "Stap 2: we doorlopen samen één keer het sollicitantenportal, waarin de sollicitant BSN, ID-bewijs en IBAN aanlevert",
+            "Stap 3: we beoordelen als HR-admin de persoonlijke gegevens en voeren de controle identiteitsverificatie uit",
+            "Stap 4: we controleren dat de contactpersoon in noodgevallen en de verklaring loonheffing automatisch zijn goedgekeurd",
+            "Stap 5: de trainer keurt goed als CFO; we volgen het maken en ondertekenen van de arbeidsovereenkomst",
+            "Stap 6: we controleren in Profit het contract, de functie, het rooster en het salaris",
             "Verwachte uitkomst: de medewerker staat in Profit met contract, functie, rooster en salaris, en de arbeidsovereenkomst staat in het dossier"
           ],
           "afas": [
             "InSite / HRM: onboarden starten en taken beoordelen",
             "HRM / Medewerker / Medewerker"
           ],
-          "tip": "Consultants onboard je altijd vanuit HRM, niet vanuit het Flex-portaal. Noteer de naam van je nieuwe medewerker: je kunt hem in de volgende opdrachten gebruiken."
+          "tip": "Consultants onboard je altijd vanuit HRM, niet vanuit het Flex-portaal."
         },
         {
           "id": "ho2",
@@ -210,7 +209,7 @@ window.TRAINING_CONFIG = {
             "Stap 1: beoordeel de roosterwijziging als HR-admin",
             "Stap 2: volg de verdere route tot en met de ondertekening (de trainer doet de stappen van HR-lead, CFO en Craft Leader)",
             "Stap 3: controleer in Profit de nieuwe roosterregel",
-            "Stap 4: doe hetzelfde voor de functiewijziging en controleer ook het functietype (Consultant, Overhead of Sales)",
+            "Stap 4: doe hetzelfde voor de functiewijziging en controleer de nieuwe functieregel",
             "Bespreekpunt: een roosterwijziging met hetzelfde aantal uren wordt automatisch goedgekeurd; alleen andere thuiswerkdagen beoordeelt de leidinggevende",
             "Bespreekpunt: andere taken uit selfservice die bij HR binnenkomen, zoals een adreswijziging en een werkgeversverklaring",
             "Verwachte uitkomst: de nieuwe rooster- en functieregel staan met de juiste ingangsdatum in Profit en het document staat in het dossier"
@@ -219,7 +218,7 @@ window.TRAINING_CONFIG = {
             "InSite / HRM: taken Personeelsadministratie",
             "HRM / Medewerker / Medewerker (tabbladen Rooster en Functie)"
           ],
-          "tip": "Het functietype bepaalt welke declaraties iemand mag doen. Zie je een functie niet in de keuzelijst, dan is die niet gekoppeld aan de werkgever van de medewerker."
+          "tip": "Zie je een functie niet in de keuzelijst, dan is die niet gekoppeld aan de werkgever van de medewerker."
         },
         {
           "id": "ho4",
@@ -227,19 +226,20 @@ window.TRAINING_CONFIG = {
           "intro": "Proces: salaris. Doel: een salariswijziging en verschillende soorten looncomponenten vastleggen, zodat ze goed in de verloning komen.",
           "punten": [
             "Testgegevens: een medewerker naar keuze; voor de uurbonus een medewerker van SynTouch of Interdobs",
-            "Stap 1: leg een salarisverhoging vast als nieuwe salarisregel met ingangsdatum",
-            "Stap 2: leg het mobiliteitsbudget vast als vaste looncomponent",
-            "Stap 3: leg een uurbonus vast als variabele looncomponent voor één periode",
-            "Stap 4: leg een eenmalige bonus vast",
-            "Stap 5: controleer per mutatie de ingangsdatum of periode",
-            "Verwachte uitkomst: de nieuwe salarisregel en de drie looncomponenten staan bij de medewerker, met de juiste datum of periode"
+            "Stap 1: vraag in InSite een salarisverhoging aan voor de medewerker en doorloop de aanvraag (de trainer doet eventuele goedkeuringsstappen)",
+            "Stap 2: controleer in Profit de nieuwe salarisregel met ingangsdatum",
+            "Stap 3: leg het mobiliteitsbudget vast als vaste looncomponent 5454",
+            "Stap 4: leg een uurbonus vast als variabele looncomponent voor één periode: 5461 bij SynTouch, 5502 bij Interdobs",
+            "Stap 5: leg een eenmalige bonus vast met looncomponent 305",
+            "Verwachte uitkomst: de nieuwe salarisregel staat in Profit en de looncomponenten staan bij de medewerker, met de juiste datum of periode"
           ],
           "afas": [
+            "InSite / HRM: salaris wijzigen (controleren)",
             "HRM / Medewerker / Medewerker (tabblad Salaris)",
             "HRM / Medewerker / Medewerker (tabblad Looncomponenten) (controleren)",
             "Salarisadministratie / Mutaties / Variabele looncomponenten (controleren)"
           ],
-          "tip": "De uurbonus geldt alleen bij SynTouch en Interdobs. Een vaste looncomponent loopt door tot je hem beëindigt; een variabele geldt alleen voor de periode waarin je hem vastlegt."
+          "tip": "De uurbonus geldt alleen bij SynTouch (5461) en Interdobs (5502). Een vaste looncomponent loopt door tot je hem beëindigt; een variabele geldt alleen voor de periode waarin je hem vastlegt."
         },
         {
           "id": "ho5",
@@ -257,26 +257,24 @@ window.TRAINING_CONFIG = {
           "afas": [
             "InSite / Personeelsadministratie / Mobiliteit (controleren)",
             "HRM / Medewerker / Medewerker (controleren)"
-          ],
-          "tip": "Leasemaatschappijen zijn per werkgever vastgelegd. Een leaseauto in het buitenland is onbelast voor TC, Interdobs en Powerdobs, en met bijtelling voor SynTouch en Blueberry."
+          ]
         },
         {
           "id": "ho6",
           "titel": "Opdracht 6 · Verlof",
-          "intro": "Proces: verlof. Doel: de verloftaken van HR uitvoeren: ouderschapsverlof beoordelen, een verlofcorrectie maken en de collectieve verlofboeking beheren.",
+          "intro": "Proces: verlof. Doel: de verloftaken van HR uitvoeren: ouderschapsverlof beoordelen en de collectieve verlofboeking beheren.",
           "punten": [
             "Testgegevens: een medewerker naar keuze; de trainer heeft een aanvraag ouderschapsverlof klaargezet",
             "Stap 1: beoordeel de aanvraag ouderschapsverlof en controleer dat het kind bij de medewerker bekend is",
-            "Stap 2: boek met een verlofcorrectie een kwaaldag af bij een medewerker",
-            "Stap 3: controleer bij een medewerker de collectieve verlofboeking voor de dag na Hemelvaart",
-            "Stap 4: verwijder die boeking bij één medewerker en controleer dat het saldo herstelt",
-            "Verwachte uitkomst: het ouderschapsverlof is goedgekeurd, de kwaaldag is afgeboekt en het saldo herstelt na het verwijderen van de collectieve boeking"
+            "Stap 2: controleer bij een medewerker de collectieve verlofboeking voor de dag na Hemelvaart",
+            "Stap 3: verwijder die boeking bij één medewerker en controleer dat het saldo herstelt",
+            "Verwachte uitkomst: het ouderschapsverlof is goedgekeurd en het saldo herstelt na het verwijderen van de collectieve boeking"
           ],
           "afas": [
             "InSite / HRM: taken Personeelsadministratie",
-            "HRM / Medewerker / Medewerker (tabblad Verlofcorrectie)"
+            "HRM / Medewerker / Medewerker"
           ],
-          "tip": "Ouderschapsverlof hangt af van het kind dat de medewerker zelf heeft toegevoegd. Kwaaldagen: 5 per jaar (pro rata); het restant gaat aan het eind van het jaar naar bovenwettelijk verlof."
+          "tip": "Ouderschapsverlof hangt af van het kind dat de medewerker zelf heeft toegevoegd."
         },
         {
           "id": "ho7",
@@ -312,20 +310,19 @@ window.TRAINING_CONFIG = {
           "afas": [
             "InSite / HRM: uit dienst melden",
             "HRM / Medewerker / Uit dienst"
-          ],
-          "tip": "Een verkeerde datum uit dienst kun je niet direct wijzigen: haal de datum uit dienst weg op het laatste contract, herstel de einddatum en meld de medewerker opnieuw uit dienst."
+          ]
         },
         {
           "id": "ho9",
-          "titel": "Opdracht 9 · Overstap naar een andere werkgever",
-          "intro": "Proces: instroom en uitstroom samen. Doel: een medewerker laten overstappen naar een andere werkgever binnen de groep.",
+          "titel": "Opdracht 9 · Overstap naar een andere werkgever (plenair)",
+          "intro": "Proces: instroom en uitstroom samen. Doel: een medewerker laten overstappen naar een andere werkgever binnen de groep. Iedereen start zelf een overstap; één ervan handelen we samen af.",
           "punten": [
-            "Testgegevens: een medewerker naar keuze die nog in dienst is, een andere dan in de eerdere opdrachten",
-            "Stap 1: start in InSite het onboarden bij de nieuwe werkgever voor deze medewerker",
-            "Stap 2: AFAS herkent dat de medewerker al bestaat en maakt eerst een uitdienstmelding voor het huidige dienstverband aan",
-            "Stap 3: handel de uitdienstmelding af zoals in opdracht 8",
-            "Stap 4: rond daarna het onboarden bij de nieuwe werkgever af zoals in opdracht 1",
-            "Stap 5: controleer in Profit dat het oude dienstverband is beëindigd en het nieuwe aansluitend begint",
+            "Testgegevens: ieder een eigen medewerker naar keuze die nog in dienst is, een andere dan in de eerdere opdrachten",
+            "Stap 1: start in InSite het onboarden bij de nieuwe werkgever voor jouw medewerker",
+            "Stap 2: zie dat AFAS herkent dat de medewerker al bestaat en eerst een uitdienstmelding voor het huidige dienstverband aanmaakt",
+            "Stap 3: samen handelen we één van de opgestarte flows af: eerst de uitdienstmelding, zoals in opdracht 8",
+            "Stap 4: daarna ronden we samen het onboarden bij de nieuwe werkgever af, zoals in opdracht 1",
+            "Stap 5: we controleren in Profit dat het oude dienstverband is beëindigd en het nieuwe aansluitend begint",
             "Verwachte uitkomst: de medewerker heeft één beëindigd dienstverband bij de oude werkgever en een nieuw dienstverband bij de nieuwe werkgever, zonder gat ertussen"
           ],
           "afas": [
@@ -337,20 +334,21 @@ window.TRAINING_CONFIG = {
         {
           "id": "ho10",
           "titel": "Opdracht 10 · Functie aanmaken en leidinggevende wijzigen",
-          "intro": "Proces: basisgegevens. Doel: het functiehuis en het organigram bijhouden, omdat die bepalen wat medewerkers mogen en bij wie taken terechtkomen.",
+          "intro": "Proces: basisgegevens. Doel: een nieuwe functie aanmaken en een medewerker in een andere eenheid zetten, omdat die bepalen wat medewerkers mogen en bij wie hun taken terechtkomen.",
           "punten": [
-            "Testgegevens: een functie die je zelf verzint, bij een werkgever naar keuze, en een eenheid naar keuze in het organigram",
+            "Testgegevens: een functie die je zelf verzint, bij een werkgever naar keuze, en een medewerker naar keuze",
             "Stap 1: maak een nieuwe functie aan in het functiehuis en geef hem een type (Consultant, Overhead of Sales)",
             "Stap 2: koppel de functie aan de werkgever en controleer dat hij in de keuzelijst bij een medewerker verschijnt",
-            "Stap 3: wijzig in het organigram de leidinggevende van een eenheid",
-            "Stap 4: controleer bij een medewerker in die eenheid wie nu de leidinggevende is",
-            "Verwachte uitkomst: de nieuwe functie is te kiezen bij medewerkers van die werkgever, en taken van medewerkers in de eenheid gaan naar de nieuwe leidinggevende"
+            "Stap 3: zet een medewerker op zijn functieregel in een andere organisatorische eenheid, met een ingangsdatum",
+            "Stap 4: controleer dat de leidinggevende van de medewerker is meegewijzigd met de nieuwe eenheid",
+            "Verwachte uitkomst: de nieuwe functie is te kiezen bij medewerkers van die werkgever, en de medewerker heeft via zijn nieuwe eenheid de nieuwe leidinggevende"
           ],
           "afas": [
-            "HRM / Organisatie / Organigram",
-            "HRM / Beheer / Functies (controleren)"
+            "HRM / Beheer / Functies (controleren)",
+            "HRM / Medewerker / Medewerker (tabblad Functie)",
+            "HRM / Organisatie / Organigram"
           ],
-          "tip": "Een functie zonder type kan declareren blokkeren. Rapportage en sturing gebeuren op Craft-niveau: een medewerker in de verkeerde eenheid komt ook in de verkeerde rapportage."
+          "tip": "Een functie zonder type kan declareren blokkeren. De leidinggevende volgt uit de eenheid op de functieregel; je wijzigt hem niet in het organigram."
         },
         {
           "id": "ho11",
