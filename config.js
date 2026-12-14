@@ -423,7 +423,7 @@ window.TRAINING_CONFIG = {
       "id": "leidinggevenden",
       "titel": "Leidinggevenden",
       "doelgroep": "Voor leidinggevenden",
-      "concept": true,
+      "concept": false,
       "sessies": [
         {
           "id": "leidinggevenden-15dec",
@@ -440,24 +440,78 @@ window.TRAINING_CONFIG = {
       ],
       "onderdelen": [
         {
-          "id": "l1",
-          "titel": "Je InSite-omgeving"
+          "id": "lo1",
+          "titel": "Opdracht 1 · Urenstaat beoordelen",
+          "intro": "Proces: van gewerkt uur tot betaalde factuur. Doel: als teamleader een urenstaat controleren, en afkeuren als de getekende urenstaat ontbreekt.",
+          "punten": [
+            "Testgegevens: jouw testmedewerker op een plaatsing met projectgroep Regie; zijn laatste urenstaat van de maand staat klaar",
+            "Stap 1: log in als leidinggevende en open de urenstaat van je testmedewerker",
+            "Stap 2: controleer of de uren kloppen en op de juiste dagen staan",
+            "Stap 3: controleer of de onkosten terecht en compleet zijn",
+            "Stap 4: dit is de laatste urenstaat van de maand: controleer of de getekende urenstaat als bijlage is toegevoegd",
+            "Stap 5: neem een besluit en licht het toe",
+            "Bespreekpunt: wat gebeurt er met de factuur als deze urenstaat blijft liggen?",
+            "Verwachte uitkomst: je ziet dat de getekende urenstaat ontbreekt; de urenstaat is afgekeurd met die reden en staat terug bij de medewerker"
+          ],
+          "tip": "Bij projectgroep Regie en Intern beoordeelt de teamleader de urenstaat, bij Fixed Price, Sprints en SoW de interne projectleider. Daarna volgen, afhankelijk van het permissieschema, de Flex administratie en de klant."
         },
         {
-          "id": "l2",
-          "titel": "Taken en signalen"
+          "id": "lo2",
+          "titel": "Opdracht 2 · Verlof beoordelen",
+          "intro": "Proces: verlof. Doel: verlofaanvragen van je team goedkeuren en afkeuren, en zien wat er daarna gebeurt.",
+          "punten": [
+            "Testgegevens: twee ingestuurde verlofaanvragen van testmedewerkers A en B in je eigen team",
+            "Stap 1: log in als leidinggevende",
+            "Stap 2: keur de verlofaanvraag van testmedewerker A goed",
+            "Stap 3: keur de verlofaanvraag van testmedewerker B af en geef een reden",
+            "Stap 4: controleer of het verlof van A is geregistreerd en het saldo is bijgewerkt",
+            "Verwachte uitkomst: het verlof van A staat geregistreerd en A heeft een taak ter info ontvangen; de aanvraag van B staat met de reden terug bij B"
+          ],
+          "tip": "Ook intrekkingen en verlofreeksen komen bij jou of je vervanger ter beoordeling."
         },
         {
-          "id": "l3",
-          "titel": "Verlof en verzuim van je team"
+          "id": "lo3",
+          "titel": "Opdracht 3 · Ziek en beter melden",
+          "intro": "Proces: verzuim. Doel: een teamlid ziek melden, een gedeeltelijk herstel vastleggen en beter melden.",
+          "punten": [
+            "Testgegevens: testmedewerker C uit je team, die nu niet ziek is",
+            "Stap 1: log in als leidinggevende",
+            "Stap 2: meld testmedewerker C ziek (overig verzuim)",
+            "Stap 3: leg via Ziekteverloop een gedeeltelijk herstel vast",
+            "Stap 4: meld C beter",
+            "Stap 5: controleer het verzuimoverzicht van C",
+            "Verwachte uitkomst: het verzuim staat geregistreerd met de juiste data en het juiste verloop; HR heeft de ziek- en betermelding ter info gekregen"
+          ],
+          "tip": "Leg als leidinggevende geen medische informatie vast."
         },
         {
-          "id": "l4",
-          "titel": "Uren en declaraties accorderen"
+          "id": "lo4",
+          "titel": "Opdracht 4 · Wijzigingen starten en ondertekenen",
+          "intro": "Proces: doorstroom. Doel: als teamleader een functiewijziging, roosterwijzigingen en een contractverlenging starten, en als craft leader een document ondertekenen.",
+          "punten": [
+            "Testgegevens: testmedewerker D uit je team, met een contract dat binnenkort afloopt; voor craft leaders ligt een document klaar ter ondertekening",
+            "Stap 1: log in als teamleader",
+            "Stap 2: start een functiewijziging voor testmedewerker D",
+            "Stap 3: start een roosterwijziging voor D waarbij alleen de thuiswerkdagen wijzigen",
+            "Stap 4: start een roosterwijziging voor D waarbij het aantal uren wijzigt",
+            "Stap 5: open de taak Beoordelen aflopend contract en kies Contract verlengen",
+            "Stap 6: log in als craft leader en onderteken het klaargezette document",
+            "Verwachte uitkomst: de functiewijziging, de urenwijziging en de contractverlenging staan bij HR admin; de wijziging van alleen de thuiswerkdagen ligt bij de leidinggevende; het document is ondertekend door de craft leader en ligt bij de medewerker"
+          ],
+          "tip": "Na jou beoordelen HR admin, HR lead (controle document) en de CFO; daarna ondertekenen de craft leader en de medewerker. Bij een gelijk aantal uren gaat een roosterwijziging automatisch door."
         },
         {
-          "id": "l5",
-          "titel": "Gegevens van je team inzien"
+          "id": "lo5",
+          "titel": "Opdracht 5 · Uit dienst melden",
+          "intro": "Proces: uitstroom. Doel: een medewerker uit dienst melden en een opzegging van een medewerker beoordelen.",
+          "punten": [
+            "Testgegevens: testmedewerker E uit je team, en testmedewerker F die zelf een opzegging heeft ingestuurd",
+            "Stap 1: log in als leidinggevende",
+            "Stap 2: meld testmedewerker E uit dienst",
+            "Stap 3: beoordeel de opzegging van testmedewerker F en keur deze goed",
+            "Verwachte uitkomst: de uitdienstmelding van E staat ter beoordeling bij HR admin; de opzegging van F staat na jouw akkoord bij HR admin"
+          ],
+          "tip": "Daarna volgen HR admin, HR lead, CFO en de ondertekening door craft leader en medewerker. Na afloop start HR het exitgesprek en krijg jij een taak ter info."
         }
       ]
     }
