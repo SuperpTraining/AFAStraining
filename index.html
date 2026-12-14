@@ -379,7 +379,7 @@ const huidig=()=>V.d.huidig.find(h=>h.ses===V.sid);
 const isDone=oid=>V.d.besproken.some(b=>b.ses===V.sid&&b.ond===oid);
 function scopeFb(){const multi=V.t.sessies.length>1;return V.d.feedback.filter(x=>!multi||x.ses===V.sid)}
 
-function renderAll(){if(!canSee()||(V.tab==='inhoud'&&!me.trainer))V.tab='training';document.querySelector('#app .tabs').hidden=!canSee();document.querySelector('[data-tab=inhoud]').hidden=!me.trainer;$('#myFb').hidden=!!me.kijker;renderHead(V.t.id);$('#sTitle').textContent='Training '+V.t.titel;$('#sDate').textContent=sesLbl(V.sid)+' · '+V.t.doelgroep.toLowerCase();
+function renderAll(){if(!canSee()||(V.tab==='inhoud'&&!me.trainer))V.tab='training';document.querySelector('#app .tabs').hidden=!canSee();document.querySelector('[data-tab=inhoud]').hidden=!me.trainer;$('#myFb').hidden=!!me.kijker;renderHead(V.t.id);$('#sTitle').textContent='Training '+V.t.titel;$('#sDate').textContent=sesLbl(V.sid)+' · '+(V.t.doelgroep.charAt(0).toLowerCase()+V.t.doelgroep.slice(1));
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===V.tab));
   $('#vTraining').hidden=V.tab!=='training';$('#vOverzicht').hidden=V.tab!=='overzicht';$('#vInhoud').hidden=V.tab!=='inhoud';if(V.tab==='inhoud')edOpen();
   renderArt();renderForm();renderData()}

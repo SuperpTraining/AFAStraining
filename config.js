@@ -150,7 +150,7 @@ window.TRAINING_CONFIG = {
     {
       "id": "hr",
       "titel": "HR",
-      "doelgroep": "Voor HR en personeelsadministratie",
+      "doelgroep": "Voor HR en personeelsadministratie, 10:00 tot 15:00",
       "concept": false,
       "sessies": [
         {
@@ -162,193 +162,214 @@ window.TRAINING_CONFIG = {
       ],
       "onderdelen": [
         {
-          "id": "h1",
-          "titel": "Werken in Profit HRM: werkgevers en organigram",
-          "duur": 15,
-          "intro": "Alle werkgevers van de groep staan in één omgeving. Het organigram bepaalt wie de leidinggevende van een medewerker is, en daarmee bij wie verlof- en verzuimtaken terechtkomen.",
+          "id": "ho1",
+          "titel": "Opdracht 1 · Onboarden via het sollicitantenportal",
+          "intro": "Proces: instroom. Doel: een nieuwe vaste medewerker van sollicitant tot medewerker in Profit brengen, en zien welke taken HR onderweg krijgt. De stagiair doen we daarna als variant.",
           "punten": [
-            "De werkgevers: SUPERP Technical Consultants (Associates gaat per 1 januari 2027 op in TC), TTM Topco, SynTouch, Interdobs, Powerdobs en Blueberry",
-            "Het organigram: 0 Holding, 1 Directie Groep/CEO, 2 Directie Groep, 4 Craft, 7 Team, 9 Medewerkers",
-            "De leidinggevende wordt automatisch bepaald uit het organigram",
-            "Medewerkers onder een organisatorische eenheid raadplegen",
-            "Wie maakt een nieuwe eenheid aan als er een team of teamlead bijkomt?"
-          ],
-          "afas": [
-            "HRM / Organisatie / Werkgever",
-            "HRM / Organisatie / Organigram",
-            "HRM / Medewerker / Medewerker"
-          ],
-          "tip": "Rapportage en sturing gebeuren op Craft-niveau. Een medewerker in de verkeerde eenheid komt dus ook in de verkeerde rapportage terecht."
-        },
-        {
-          "id": "h2",
-          "titel": "Het medewerkerdossier in Profit",
-          "duur": 25,
-          "intro": "Contract, functie, rooster en salaris leg je vast met een ingangsdatum. Een wijziging binnen het dienstverband is een nieuwe regel, geen nieuw dienstverband.",
-          "punten": [
-            "Tabbladen Contract, Functie en Rooster: een nieuwe regel toevoegen met ingangsdatum",
-            "Functies zijn per werkgever ingericht; de functie bepaalt ook de tekst op de loonstrook",
-            "Type functie Consultant, Overhead of Sales bepaalt welke declaraties iemand mag doen",
-            "Dienstbetrekkingen: vaste uren, stagiair, zzp, inleen extern en inleen intern",
-            "Arbeidsvoorwaarde per label, zoals SynTouch, Superp, Superp (voor 2012 in dienst), Interdobs, Powerdobs en Blueberry",
-            "Bij een nieuwe contract-, functie- of roosterregel maakt Profit automatisch een nieuwe salarisregel aan"
-          ],
-          "afas": [
-            "HRM / Medewerker / Medewerker"
-          ],
-          "tip": "Zie je een functie niet in de keuzelijst, dan is die niet gekoppeld aan de werkgever van de medewerker."
-        },
-        {
-          "id": "h3",
-          "titel": "Instroom: onboarden",
-          "duur": 25,
-          "intro": "HR start het onboarden in InSite. De nieuwe medewerker levert zijn gegevens aan via het portaal, HR beoordeelt die, en na akkoord van de CFO staat de medewerker in Profit.",
-          "punten": [
-            "Profielen: onboarden vaste medewerker, stagiair, zzp en externe inleen",
-            "De sollicitant krijgt automatisch een mail om BSN, ID-bewijs en IBAN in het portaal aan te leveren",
-            "HR-admin beoordeelt de persoonlijke gegevens en voert de controle identiteitsverificatie uit (geen Valicare)",
-            "De contactpersoon in noodgevallen en de verklaring loonheffing worden automatisch goedgekeurd",
-            "Daarna volgen de beoordeling door de CFO en het genereren van de overeenkomst",
-            "Controleer het resultaat in Profit: contract, functie, rooster en salaris",
-            "Consultants altijd vanuit HRM onboarden, niet vanuit het Flex-portaal"
+            "Testgegevens: een nieuwe medewerker die je zelf verzint, bij een werkgever naar keuze",
+            "Stap 1: start in InSite het profiel Onboarden vaste medewerker en vul de basisgegevens in",
+            "Stap 2: doorloop als sollicitant het sollicitantenportal via de uitnodiging en lever BSN, ID-bewijs en IBAN aan",
+            "Stap 3: beoordeel als HR-admin de persoonlijke gegevens en voer de controle identiteitsverificatie uit",
+            "Stap 4: controleer dat de contactpersoon in noodgevallen en de verklaring loonheffing automatisch zijn goedgekeurd",
+            "Stap 5: de trainer keurt goed als CFO; volg daarna het maken en ondertekenen van de arbeidsovereenkomst",
+            "Stap 6: controleer in Profit het contract, de functie, het rooster en het salaris",
+            "Variant stagiair: start het profiel Onboarden stagiair en bespreek wat er anders gaat dan bij een vaste medewerker",
+            "Verwachte uitkomst: de medewerker staat in Profit met contract, functie, rooster en salaris, en de arbeidsovereenkomst staat in het dossier"
           ],
           "afas": [
             "InSite / HRM: onboarden starten en taken beoordelen",
             "HRM / Medewerker / Medewerker"
           ],
-          "tip": "Als er nog een lopend dienstverband is, beëindigt de workflow dat automatisch en start de uitdienst-workflow."
+          "tip": "Consultants onboard je altijd vanuit HRM, niet vanuit het Flex-portaal. Noteer de naam van je nieuwe medewerker: je kunt hem in de volgende opdrachten gebruiken."
         },
         {
-          "id": "h4",
-          "titel": "Doorstroom: rooster, functie en contractverlenging",
-          "duur": 25,
-          "intro": "Wijzigingen voor een medewerker lopen via een workflow in InSite. HR-admin beoordeelt, de HR-lead controleert het document en de CFO geeft akkoord. Daarna volgt de ondertekening en staat de wijziging in Profit.",
+          "id": "ho2",
+          "titel": "Opdracht 2 · Contract verlengen en naar onbepaalde tijd",
+          "intro": "Proces: doorstroom. Doel: een aflopend contract verlengen vanuit het signaal, en een tijdelijk contract omzetten naar onbepaalde tijd.",
           "punten": [
-            "Contract verlengen start vanuit het signaal einde contract: de taak Beoordelen aflopend contract",
-            "Rooster wijzigen: bij een gelijk aantal uren wordt automatisch goedgekeurd, bij alleen andere thuiswerkdagen beoordeelt de leidinggevende, bij een urenwijziging volgt de volledige flow",
-            "Functie wijzigen: dezelfde route als contractverlenging",
-            "Ondertekening door de Craft Leader en de medewerker",
-            "Na afronding de nieuwe regel in Profit controleren",
-            "Nog open: de documenten voor deze drie processen zijn nog niet ingericht"
+            "Testgegevens: een medewerker naar keuze met een tijdelijk contract; de trainer heeft een signaal einde contract klaargezet",
+            "Stap 1: open de taak Beoordelen aflopend contract en kies voor verlengen",
+            "Stap 2: beoordeel als HR-admin de nieuwe einddatum en contractgegevens",
+            "Stap 3: de trainer doet de controle van het document als HR-lead, het akkoord als CFO en de ondertekening als Craft Leader en medewerker",
+            "Stap 4: controleer in Profit de nieuwe contractregel en in het dossier het document",
+            "Stap 5: herhaal bij een tweede medewerker, nu met een contract voor onbepaalde tijd",
+            "Verwachte uitkomst: beide medewerkers hebben een nieuwe contractregel met de juiste ingangsdatum, en het ondertekende document staat in het dossier"
           ],
           "afas": [
             "InSite / HRM: taken Personeelsadministratie",
-            "HRM / Medewerker / Medewerker"
+            "HRM / Medewerker / Medewerker (tabblad Contract)"
           ],
-          "tip": "De HR-lead staat ook in de groep Personeelsadministratie, zodat taken niet blijven liggen bij ziekte of verlof."
+          "tip": "Een verlenging is een nieuwe contractregel binnen hetzelfde dienstverband, geen nieuw dienstverband. Bij een nieuwe contractregel maakt Profit automatisch een nieuwe salarisregel aan."
         },
         {
-          "id": "h5",
-          "titel": "Uitstroom: uit dienst, exitgesprek en transitievergoeding",
-          "duur": 20,
-          "intro": "Uit dienst gaat via een workflow die de teamleader, de medewerker zelf of HR kan starten. Aan het eind krijgt HR een taak om het exitgesprek te voeren.",
+          "id": "ho3",
+          "titel": "Opdracht 3 · Rooster en functie wijzigen",
+          "intro": "Proces: doorstroom. Doel: een rooster- en een functiewijziging beoordelen en controleren dat ze goed in Profit staan.",
           "punten": [
-            "Workflow: beoordelen teamleader (alleen als de medewerker zelf start), HR-admin, controle document HR-lead, CFO, ondertekening Craft Leader en medewerker",
-            "Reden uit dienst kiezen; bij reden Overig is de toelichting verplicht",
-            "Exitgesprek: HR start het profiel, uploadt het verslag en de medewerker krijgt het ter info",
-            "Transitievergoeding: HR start of de uitdienst-workflow start hem, daarna CFO en salarisverwerking",
-            "In Profit kan uit dienst ook via de Uit dienst-wizard",
-            "Nog open: het document voor uit dienst"
+            "Testgegevens: twee medewerkers naar keuze; de trainer heeft voor de een een roosterwijziging en voor de ander een functiewijziging klaargezet",
+            "Stap 1: beoordeel de roosterwijziging als HR-admin",
+            "Stap 2: volg de verdere route tot en met de ondertekening (de trainer doet de stappen van HR-lead, CFO en Craft Leader)",
+            "Stap 3: controleer in Profit de nieuwe roosterregel",
+            "Stap 4: doe hetzelfde voor de functiewijziging en controleer ook het functietype (Consultant, Overhead of Sales)",
+            "Bespreekpunt: een roosterwijziging met hetzelfde aantal uren wordt automatisch goedgekeurd; alleen andere thuiswerkdagen beoordeelt de leidinggevende",
+            "Bespreekpunt: andere taken uit selfservice die bij HR binnenkomen, zoals een adreswijziging en een werkgeversverklaring",
+            "Verwachte uitkomst: de nieuwe rooster- en functieregel staan met de juiste ingangsdatum in Profit en het document staat in het dossier"
           ],
           "afas": [
-            "InSite / HRM: uit dienst melden",
-            "HRM / Medewerker / Uit dienst"
+            "InSite / HRM: taken Personeelsadministratie",
+            "HRM / Medewerker / Medewerker (tabbladen Rooster en Functie)"
           ],
-          "tip": "Een verkeerde datum uit dienst kun je niet direct wijzigen. Haal de datum uit dienst weg op het laatste contract, herstel de einddatum en meld de medewerker opnieuw uit dienst."
+          "tip": "Het functietype bepaalt welke declaraties iemand mag doen. Zie je een functie niet in de keuzelijst, dan is die niet gekoppeld aan de werkgever van de medewerker."
         },
         {
-          "id": "h6",
-          "titel": "Verlof: aanvragen, saldi en correcties",
-          "duur": 25,
-          "intro": "Medewerkers vragen verlof aan in InSite of de Pocket-app en de leidinggevende keurt het goed. HR beheert in Profit de saldi, de correcties en de bijzondere regelingen.",
+          "id": "ho4",
+          "titel": "Opdracht 4 · Salaris en looncomponenten",
+          "intro": "Proces: salaris. Doel: een salariswijziging en verschillende soorten looncomponenten vastleggen, zodat ze goed in de verloning komen.",
           "punten": [
-            "Verlofsoorten: vakantie, bijzonder verlof, geboorteverlof, aanvullend geboorteverlof, betaald en onbetaald ouderschapsverlof",
-            "Ouderschapsverlof beoordeelt HR; het hangt af van het kind dat de medewerker zelf heeft toegevoegd",
-            "ADV-saldo gaat mee naar het volgende jaar",
-            "Kwaaldagen: 5 per jaar (pro rata), bij ziekte afgeboekt met een verlofcorrectie; het restant gaat aan het eind van het jaar naar bovenwettelijk verlof",
-            "De dag na Hemelvaart is een collectieve verlofboeking die per medewerker verwijderd kan worden",
-            "10 extra verlofdagen vanaf 64 jaar",
-            "Verlofcorrectie toevoegen, eventueel met verrekening in de salarisverwerking"
+            "Testgegevens: een medewerker naar keuze; voor de uurbonus een medewerker van SynTouch of Interdobs",
+            "Stap 1: leg een salarisverhoging vast als nieuwe salarisregel met ingangsdatum",
+            "Stap 2: leg het mobiliteitsbudget vast als vaste looncomponent",
+            "Stap 3: leg een uurbonus vast als variabele looncomponent voor één periode",
+            "Stap 4: leg een eenmalige bonus vast",
+            "Stap 5: controleer per mutatie de ingangsdatum of periode",
+            "Verwachte uitkomst: de nieuwe salarisregel en de drie looncomponenten staan bij de medewerker, met de juiste datum of periode"
           ],
           "afas": [
-            "HRM / Medewerker / Medewerker (tabblad Verlofcorrectie)",
-            "InSite / Mijn InSite / Verlofportaal"
+            "HRM / Medewerker / Medewerker (tabblad Salaris)",
+            "HRM / Medewerker / Medewerker (tabblad Looncomponenten) (controleren)",
+            "Salarisadministratie / Mutaties / Variabele looncomponenten (controleren)"
           ],
-          "tip": "Uit de test: de collectieve verlofboeking ging niet door, en verlof kopen en verkopen was nog zichtbaar. Controleer beide vóór de training."
+          "tip": "De uurbonus geldt alleen bij SynTouch en Interdobs. Een vaste looncomponent loopt door tot je hem beëindigt; een variabele geldt alleen voor de periode waarin je hem vastlegt."
         },
         {
-          "id": "h7",
-          "titel": "Verzuim: ziek- en betermelden",
-          "duur": 20,
-          "intro": "Een ziekmelding wordt direct in Profit vastgelegd; de leidinggevende en HR krijgen hem ter info. Wijzigingen in het verzuimverloop doe je in Profit of via HRM in InSite.",
+          "id": "ho5",
+          "titel": "Opdracht 5 · Leaseauto en leasefiets",
+          "intro": "Proces: mobiliteit. Doel: een vervoermiddel aanmaken, aan een medewerker koppelen en wisselen, en de bijtelling en eigen bijdrage controleren.",
           "punten": [
-            "Ziekmelden, betermelden en het ziekteverloop aanpassen",
-            "Zwangerschapsverlof: let op de bewaarplicht richting UWV",
-            "Pleeg- en adoptieverlof beoordeelt HR",
-            "Gedeeltelijk herstel en een verpleegadres vastleggen",
-            "Kwaaldagen afboeken bij ziekte (zie het onderdeel Verlof)",
-            "Nog open: welke verzuimsignalen (Wet poortwachter) in AFAS komen"
+            "Testgegevens: een medewerker naar keuze, een leaseauto en een leasefiets die je zelf aanmaakt",
+            "Stap 1: maak in InSite een leaseauto aan bij de leasemaatschappij van de werkgever van de medewerker",
+            "Stap 2: koppel de leaseauto aan de medewerker met een ingangsdatum",
+            "Stap 3: controleer de bijtelling en de eigen bijdrage",
+            "Stap 4: wissel de medewerker naar een andere leaseauto: beëindig de oude koppeling en koppel de nieuwe",
+            "Stap 5: maak een leasefiets aan en koppel die aan een medewerker; controleer ook hier de bijtelling",
+            "Verwachte uitkomst: de medewerker heeft op elk moment één gekoppelde leaseauto zonder overlap, en bijtelling en eigen bijdrage kloppen"
+          ],
+          "afas": [
+            "InSite / Personeelsadministratie / Mobiliteit (controleren)",
+            "HRM / Medewerker / Medewerker (controleren)"
+          ],
+          "tip": "Leasemaatschappijen zijn per werkgever vastgelegd. Een leaseauto in het buitenland is onbelast voor TC, Interdobs en Powerdobs, en met bijtelling voor SynTouch en Blueberry."
+        },
+        {
+          "id": "ho6",
+          "titel": "Opdracht 6 · Verlof",
+          "intro": "Proces: verlof. Doel: de verloftaken van HR uitvoeren: ouderschapsverlof beoordelen, een verlofcorrectie maken en de collectieve verlofboeking beheren.",
+          "punten": [
+            "Testgegevens: een medewerker naar keuze; de trainer heeft een aanvraag ouderschapsverlof klaargezet",
+            "Stap 1: beoordeel de aanvraag ouderschapsverlof en controleer dat het kind bij de medewerker bekend is",
+            "Stap 2: boek met een verlofcorrectie een kwaaldag af bij een medewerker",
+            "Stap 3: controleer bij een medewerker de collectieve verlofboeking voor de dag na Hemelvaart",
+            "Stap 4: verwijder die boeking bij één medewerker en controleer dat het saldo herstelt",
+            "Verwachte uitkomst: het ouderschapsverlof is goedgekeurd, de kwaaldag is afgeboekt en het saldo herstelt na het verwijderen van de collectieve boeking"
+          ],
+          "afas": [
+            "InSite / HRM: taken Personeelsadministratie",
+            "HRM / Medewerker / Medewerker (tabblad Verlofcorrectie)"
+          ],
+          "tip": "Ouderschapsverlof hangt af van het kind dat de medewerker zelf heeft toegevoegd. Kwaaldagen: 5 per jaar (pro rata); het restant gaat aan het eind van het jaar naar bovenwettelijk verlof."
+        },
+        {
+          "id": "ho7",
+          "titel": "Opdracht 7 · Verzuim",
+          "intro": "Proces: verzuim. Doel: een verzuim van ziekmelding tot herstel vastleggen, inclusief zwangerschapsverlof en gedeeltelijk herstel.",
+          "punten": [
+            "Testgegevens: twee medewerkers naar keuze",
+            "Stap 1: meld de eerste medewerker ziek en controleer wie de melding ter info krijgt",
+            "Stap 2: leg een gedeeltelijk herstel vast",
+            "Stap 3: meld de medewerker volledig beter",
+            "Stap 4: leg bij de tweede medewerker zwangerschapsverlof vast",
+            "Verwachte uitkomst: het verzuimverloop klopt, de leidinggevende en HR zijn op de hoogte en het zwangerschapsverlof staat goed geregistreerd"
           ],
           "afas": [
             "HRM / Medewerker / Medewerker (tabblad Verzuim)",
             "InSite / HRM / Verzuim / Ziekteverloop"
           ],
-          "tip": "Wijzigt het rooster tijdens het verzuim, dan moet je het aantal uren in de verzuimmelding zelf aanpassen."
+          "tip": "Wijzigt het rooster tijdens het verzuim, pas dan het aantal uren in de verzuimmelding zelf aan. Let bij zwangerschapsverlof op de bewaarplicht richting UWV."
         },
         {
-          "id": "h8",
-          "titel": "Selfservice-verzoeken die bij HR binnenkomen",
-          "duur": 15,
-          "intro": "De meeste wijzigingen die medewerkers zelf doen, worden automatisch goedgekeurd. Een paar komen als taak bij HR binnen.",
+          "id": "ho8",
+          "titel": "Opdracht 8 · Uit dienst",
+          "intro": "Proces: uitstroom. Doel: een uitdienstmelding afhandelen, het exitgesprek vastleggen, de transitievergoeding starten en het vervoermiddel innemen.",
           "punten": [
-            "Adreswijziging: HR beoordeelt, en herinnert aan wijzigingen bij arbodienst, lease, verzekeraar en pensioen",
-            "Personalia, bankrekening, contactpersoon in noodgevallen en familie: automatisch goedgekeurd",
-            "Werkgeversverklaring: bij een tijdelijk contract beoordeelt eerst de leidinggevende, daarna vult HR of salarisverwerking het document aan",
-            "Bij livegang mogelijk eenmalig een taak voor iedereen om noodcontacten vast te leggen"
+            "Testgegevens: een medewerker naar keuze, een andere dan in de eerdere opdrachten; de trainer heeft een uitdienstmelding klaargezet",
+            "Stap 1: beoordeel de uitdienstmelding als HR-admin; let op de reden (bij Overig is een toelichting verplicht)",
+            "Stap 2: volg de route tot en met de ondertekening (de trainer doet de stappen van HR-lead, CFO en Craft Leader)",
+            "Stap 3: pak de taak voor het exitgesprek op, start het profiel Exitgesprek en upload een verslag",
+            "Stap 4: start de transitievergoeding, of controleer dat de uitdienst-workflow hem heeft gestart, en volg de taak naar CFO en salarisverwerking",
+            "Stap 5: beëindig de koppeling met de leaseauto of leasefiets per de datum uit dienst",
+            "Verwachte uitkomst: de medewerker staat uit dienst, het exitgesprek en het uitdienstdocument staan in het dossier, de transitievergoeding is gestart en het vervoermiddel is ontkoppeld"
           ],
           "afas": [
-            "InSite / HRM: taken Personeelsadministratie"
+            "InSite / HRM: uit dienst melden",
+            "HRM / Medewerker / Uit dienst"
           ],
-          "tip": "Een gewijzigde bankrekening raakt de salarisbetaling. Controleer bij twijfel of de wijziging goed is doorgekomen."
+          "tip": "Een verkeerde datum uit dienst kun je niet direct wijzigen: haal de datum uit dienst weg op het laatste contract, herstel de einddatum en meld de medewerker opnieuw uit dienst."
         },
         {
-          "id": "h9",
-          "titel": "Dossier, documenten en signalen",
-          "duur": 15,
-          "intro": "Documenten en verslagen bewaar je in het digitale dossier van de medewerker. Signalen helpen om op tijd actie te nemen.",
+          "id": "ho9",
+          "titel": "Opdracht 9 · Overstap naar een andere werkgever",
+          "intro": "Proces: instroom en uitstroom samen. Doel: een medewerker laten overstappen naar een andere werkgever binnen de groep.",
           "punten": [
-            "Dossieritems toevoegen en raadplegen bij de medewerker",
-            "Vertrouwelijke dossieritems: wie mag wat zien",
-            "Signaal einde contract: start de beoordeling van een aflopend contract",
-            "Signaal verlofsaldo vervalt binnen 90 dagen",
-            "Wens: een signaal 6 maanden voor de AOW-leeftijd",
-            "Nog open: de inrichting van de vertrouwelijke dossieritems"
+            "Testgegevens: een medewerker naar keuze die nog in dienst is, een andere dan in de eerdere opdrachten",
+            "Stap 1: start in InSite het onboarden bij de nieuwe werkgever voor deze medewerker",
+            "Stap 2: AFAS herkent dat de medewerker al bestaat en maakt eerst een uitdienstmelding voor het huidige dienstverband aan",
+            "Stap 3: handel de uitdienstmelding af zoals in opdracht 8",
+            "Stap 4: rond daarna het onboarden bij de nieuwe werkgever af zoals in opdracht 1",
+            "Stap 5: controleer in Profit dat het oude dienstverband is beëindigd en het nieuwe aansluitend begint",
+            "Verwachte uitkomst: de medewerker heeft één beëindigd dienstverband bij de oude werkgever en een nieuw dienstverband bij de nieuwe werkgever, zonder gat ertussen"
           ],
           "afas": [
-            "HRM / Medewerker / Medewerker (tabblad Dossier, controleren)"
-          ],
-          "tip": "Gegenereerde documenten, zoals een arbeidsovereenkomst, komen automatisch als dossieritem bij de medewerker."
-        },
-        {
-          "id": "h10",
-          "titel": "Mobiliteit en declaraties",
-          "duur": 10,
-          "intro": "Leasemaatschappijen zijn per werkgever vastgelegd. Declaraties beoordelen de leidinggevende en de CFO, maar welke declaraties iemand mag doen, hangt af van de werkgever en het functietype.",
-          "punten": [
-            "Leasemaatschappijen per werkgever",
-            "Kosten leaseauto buitenland: onbelast voor TC, Interdobs en Powerdobs, met bijtelling voor SynTouch en Blueberry",
-            "Parkeerkosten zonder leaseauto alleen voor TC",
-            "Een ontbrekend functietype kan declareren blokkeren"
-          ],
-          "afas": [
+            "InSite / HRM: onboarden starten",
             "HRM / Medewerker / Medewerker"
-          ]
+          ],
+          "tip": "Laat het nieuwe dienstverband aansluiten op de datum uit dienst bij de oude werkgever, zodat er geen gat ontstaat."
         },
         {
-          "id": "h11",
-          "titel": "Vragen en afsluiting",
-          "duur": 10,
-          "intro": "Ruimte voor vragen, en een terugblik op de onderdelen die nog onduidelijk zijn."
+          "id": "ho10",
+          "titel": "Opdracht 10 · Functie aanmaken en leidinggevende wijzigen",
+          "intro": "Proces: basisgegevens. Doel: het functiehuis en het organigram bijhouden, omdat die bepalen wat medewerkers mogen en bij wie taken terechtkomen.",
+          "punten": [
+            "Testgegevens: een functie die je zelf verzint, bij een werkgever naar keuze, en een eenheid naar keuze in het organigram",
+            "Stap 1: maak een nieuwe functie aan in het functiehuis en geef hem een type (Consultant, Overhead of Sales)",
+            "Stap 2: koppel de functie aan de werkgever en controleer dat hij in de keuzelijst bij een medewerker verschijnt",
+            "Stap 3: wijzig in het organigram de leidinggevende van een eenheid",
+            "Stap 4: controleer bij een medewerker in die eenheid wie nu de leidinggevende is",
+            "Verwachte uitkomst: de nieuwe functie is te kiezen bij medewerkers van die werkgever, en taken van medewerkers in de eenheid gaan naar de nieuwe leidinggevende"
+          ],
+          "afas": [
+            "HRM / Organisatie / Organigram",
+            "HRM / Beheer / Functies (controleren)"
+          ],
+          "tip": "Een functie zonder type kan declareren blokkeren. Rapportage en sturing gebeuren op Craft-niveau: een medewerker in de verkeerde eenheid komt ook in de verkeerde rapportage."
+        },
+        {
+          "id": "ho11",
+          "titel": "Opdracht 11 · Overzichten",
+          "intro": "Proces: rapportage. Doel: weten waar je de overzichten van verlofsaldi, verzuim en leaseauto's vindt, en wat ze laten zien.",
+          "punten": [
+            "Testgegevens: geen; je bekijkt de overzichten voor de hele groep of een werkgever naar keuze",
+            "Stap 1: open het overzicht van de verlofsaldi en zoek een medewerker uit de eerdere opdrachten op",
+            "Stap 2: open het verzuimoverzicht en zoek het verzuim uit opdracht 7 terug",
+            "Stap 3: open het overzicht van de leaseauto's en zoek de koppelingen uit opdracht 5 terug",
+            "Stap 4: filter of selecteer op een werkgever en een eenheid",
+            "Verwachte uitkomst: je vindt elk overzicht terug en ziet je eigen mutaties van vandaag erin"
+          ],
+          "afas": [
+            "InSite / HRM: overzichten verlof en verzuim (controleren)",
+            "InSite / Personeelsadministratie / Mobiliteit (controleren)",
+            "Profit: analyses verlof en verzuim (controleren)"
+          ],
+          "tip": "Bespreek welke overzichten je wekelijks of maandelijks wilt bekijken."
         }
       ]
     },
