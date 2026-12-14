@@ -13,6 +13,7 @@ window.TRAINING_CONFIG = {
   /* Trainingen, sessies (datum JJJJ-MM-DD, dagdeel "overdag" of "avond", start "UU:MM") en onderdelen.
      Deelnemers kunnen een sessie openen vanaf de starttijd tot het eind van die dag. Trainers altijd.
      Per onderdeel mogelijk: titel, duur (minuten), intro, punten [..], afas [menupaden], tip.
+     Per training mogelijk: links [{titel, url, toelichting}], bovenaan de trainingspagina getoond.
      Wijzig een id niet meer zodra er feedback op is gegeven. */
   trainingen: [
     {
@@ -151,6 +152,13 @@ window.TRAINING_CONFIG = {
       "id": "hr",
       "titel": "HR",
       "doelgroep": "Voor HR en personeelsadministratie, 10:00 tot 15:00",
+      "links": [
+        {
+          "titel": "Open de InSite-testomgeving voor de HR-training",
+          "url": "https://36410.insitetest.afas.online/test1/",
+          "toelichting": "Hier voer je de opdrachten uit."
+        }
+      ],
       "concept": false,
       "sessies": [
         {

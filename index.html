@@ -109,6 +109,8 @@ textarea{resize:vertical;min-height:84px}
 .tabs button[aria-selected=true]{background:#fff;color:var(--h);font-weight:500}
 .state{font-size:14px;padding:9px 14px;border-radius:4px;background:var(--cy-t);color:var(--h);margin-bottom:14px}
 .state.warn{background:var(--warn-t);color:#6B4300}
+.tlinks{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;background:var(--cy-t);border:1px solid var(--cy);border-radius:4px;padding:12px 16px;margin-bottom:16px}.tlinks .small{color:var(--h)}
+.tlink-btn{display:inline-flex;align-items:center;gap:6px;background:var(--hd);color:#fff;text-decoration:none;font-weight:500;padding:8px 16px;border-radius:4px;min-height:40px}.tlink-btn:hover{background:var(--hd2)}
 .follow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:var(--hd);color:#fff;border-radius:4px;padding:11px 16px;margin-bottom:16px}
 .follow b{color:var(--cy)}.follow .btn{margin-left:auto;background:var(--cy);color:var(--hd)}
 .col{display:grid;gap:18px}
@@ -146,6 +148,7 @@ textarea{resize:vertical;min-height:84px}
     <nav class="onds" id="onds" aria-label="Onderdelen"></nav>
   </aside>
   <main>
+    <div id="tlinks" class="tlinks" hidden></div>
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="training" aria-selected="true">Training</button>
       <button role="tab" data-tab="overzicht" aria-selected="false">Feedback-overzicht <span class="cnt" id="fbCnt">0</span></button>
@@ -379,7 +382,8 @@ const huidig=()=>V.d.huidig.find(h=>h.ses===V.sid);
 const isDone=oid=>V.d.besproken.some(b=>b.ses===V.sid&&b.ond===oid);
 function scopeFb(){const multi=V.t.sessies.length>1;return V.d.feedback.filter(x=>!multi||x.ses===V.sid)}
 
-function renderAll(){if(!canSee()||(V.tab==='inhoud'&&!me.trainer))V.tab='training';document.querySelector('#app .tabs').hidden=!canSee();document.querySelector('[data-tab=inhoud]').hidden=!me.trainer;$('#myFb').hidden=!!me.kijker;renderHead(V.t.id);$('#sTitle').textContent='Training '+V.t.titel;$('#sDate').textContent=sesLbl(V.sid)+' · '+(V.t.doelgroep.charAt(0).toLowerCase()+V.t.doelgroep.slice(1));
+function renderLinks(){const el=$('#tlinks'),L=(V.t.links||[]).filter(l=>l&&/^https:\/\//.test(l.url||''));el.hidden=!L.length;el.innerHTML=L.map(l=>`<a class="tlink-btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.titel||l.url)} <span aria-hidden="true">↗</span></a>${l.toelichting?`<span class="small">${esc(l.toelichting)}</span>`:''}`).join('')}
+function renderAll(){renderLinks();if(!canSee()||(V.tab==='inhoud'&&!me.trainer))V.tab='training';document.querySelector('#app .tabs').hidden=!canSee();document.querySelector('[data-tab=inhoud]').hidden=!me.trainer;$('#myFb').hidden=!!me.kijker;renderHead(V.t.id);$('#sTitle').textContent='Training '+V.t.titel;$('#sDate').textContent=sesLbl(V.sid)+' · '+(V.t.doelgroep.charAt(0).toLowerCase()+V.t.doelgroep.slice(1));
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===V.tab));
   $('#vTraining').hidden=V.tab!=='training';$('#vOverzicht').hidden=V.tab!=='overzicht';$('#vInhoud').hidden=V.tab!=='inhoud';if(V.tab==='inhoud')edOpen();
   renderArt();renderForm();renderData()}
