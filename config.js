@@ -338,27 +338,8 @@ window.TRAINING_CONFIG = {
           "tip": "Laat het nieuwe dienstverband aansluiten op de datum uit dienst bij de oude werkgever, zodat er geen gat ontstaat."
         },
         {
-          "id": "ho10",
-          "titel": "Opdracht 10 · Functie aanmaken en leidinggevende wijzigen",
-          "intro": "Proces: basisgegevens. Doel: een nieuwe functie aanmaken en een medewerker in een andere eenheid zetten, omdat die bepalen wat medewerkers mogen en bij wie hun taken terechtkomen.",
-          "punten": [
-            "Testgegevens: een functie die je zelf verzint, bij een werkgever naar keuze, en een medewerker naar keuze",
-            "Stap 1: maak een nieuwe functie aan in het functiehuis en geef hem een type (Consultant, Overhead of Sales)",
-            "Stap 2: koppel de functie aan de werkgever en controleer dat hij in de keuzelijst bij een medewerker verschijnt",
-            "Stap 3: zet een medewerker op zijn functieregel in een andere organisatorische eenheid, met een ingangsdatum",
-            "Stap 4: controleer dat de leidinggevende van de medewerker is meegewijzigd met de nieuwe eenheid",
-            "Verwachte uitkomst: de nieuwe functie is te kiezen bij medewerkers van die werkgever, en de medewerker heeft via zijn nieuwe eenheid de nieuwe leidinggevende"
-          ],
-          "afas": [
-            "HRM / Beheer / Functies (controleren)",
-            "HRM / Medewerker / Medewerker (tabblad Functie)",
-            "HRM / Organisatie / Organigram"
-          ],
-          "tip": "Een functie zonder type kan declareren blokkeren. De leidinggevende volgt uit de eenheid op de functieregel; je wijzigt hem niet in het organigram."
-        },
-        {
           "id": "ho11",
-          "titel": "Opdracht 11 · Overzichten",
+          "titel": "Opdracht 10 · Overzichten",
           "intro": "Proces: rapportage. Doel: weten waar je de overzichten van verlofsaldi, verzuim en leaseauto's vindt, en wat ze laten zien.",
           "punten": [
             "Testgegevens: geen; je bekijkt de overzichten voor de hele groep of een werkgever naar keuze",
