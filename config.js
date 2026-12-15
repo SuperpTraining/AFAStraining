@@ -406,12 +406,24 @@ window.TRAINING_CONFIG = {
       ],
       "onderdelen": [
         {
+          "id": "lo0",
+          "titel": "Opdracht 1 · Inloggen op InSite",
+          "intro": "Proces: basis. Doel: inloggen op InSite, zodat je de rest van de avond kunt meedoen.",
+          "punten": [
+            "Stap 1: klik bovenaan deze pagina op Open de InSite-testomgeving",
+            "Stap 2: heb je nog geen AFAS Online-account? Maak er dan een aan met je werkmailadres",
+            "Stap 3: log in",
+            "Verwachte uitkomst: je bent ingelogd op InSite en ziet de pagina HRM voor leidinggevenden"
+          ],
+          "tip": "Lukt inloggen niet, meld het meteen bij de trainer. Na de livegang gaan inlogproblemen via service@superp.nl."
+        },
+        {
           "id": "lo1",
-          "titel": "Opdracht 1 · Urenstaat beoordelen",
+          "titel": "Opdracht 2 · Urenstaat beoordelen",
           "intro": "Proces: van gewerkt uur tot betaalde factuur. Doel: als teamleader een urenstaat controleren, en afkeuren als de getekende urenstaat ontbreekt.",
           "punten": [
-            "Testgegevens: jouw testmedewerker op een plaatsing met projectgroep Regie; zijn laatste urenstaat van de maand staat klaar",
-            "Stap 1: log in als leidinggevende en open de urenstaat van je testmedewerker",
+            "Testgegevens: een medewerker uit je team op een plaatsing met projectgroep Regie; zijn laatste urenstaat van de maand staat klaar",
+            "Stap 1: open als leidinggevende de urenstaat van die medewerker",
             "Stap 2: controleer of de uren kloppen en op de juiste dagen staan",
             "Stap 3: controleer of de onkosten terecht en compleet zijn",
             "Stap 4: dit is de laatste urenstaat van de maand: controleer of de getekende urenstaat als bijlage is toegevoegd",
@@ -423,61 +435,53 @@ window.TRAINING_CONFIG = {
         },
         {
           "id": "lo2",
-          "titel": "Opdracht 2 · Verlof beoordelen",
-          "intro": "Proces: verlof. Doel: verlofaanvragen van je team goedkeuren en afkeuren, en zien wat er daarna gebeurt.",
+          "titel": "Opdracht 3 · Verlofaanvraag beoordelen",
+          "intro": "Proces: verlof. Doel: een verlofaanvraag van je team goedkeuren en zien wat er daarna gebeurt.",
           "punten": [
-            "Testgegevens: twee ingestuurde verlofaanvragen van testmedewerkers A en B in je eigen team",
-            "Stap 1: log in als leidinggevende",
-            "Stap 2: keur de verlofaanvraag van testmedewerker A goed",
-            "Stap 3: keur de verlofaanvraag van testmedewerker B af en geef een reden",
-            "Stap 4: controleer of het verlof van A is geregistreerd en het saldo is bijgewerkt",
-            "Verwachte uitkomst: het verlof van A staat geregistreerd en A heeft een taak ter info ontvangen; de aanvraag van B staat met de reden terug bij B"
+            "Testgegevens: de verlofaanvraag van een medewerker uit je team die voor je klaarstaat",
+            "Stap 1: open als leidinggevende de verlofaanvraag",
+            "Stap 2: keur de aanvraag goed",
+            "Stap 3: controleer of het verlof is geregistreerd en het saldo is bijgewerkt",
+            "Verwachte uitkomst: het verlof staat geregistreerd, het saldo is bijgewerkt en de medewerker heeft een taak ter info ontvangen"
           ],
           "tip": "Ook intrekkingen en verlofreeksen komen bij jou of je vervanger ter beoordeling."
         },
         {
           "id": "lo3",
-          "titel": "Opdracht 3 · Ziek en beter melden",
-          "intro": "Proces: verzuim. Doel: een teamlid ziek melden, een gedeeltelijk herstel vastleggen en beter melden.",
+          "titel": "Opdracht 4 · Een medewerker ziek melden",
+          "intro": "Proces: verzuim. Doel: een medewerker ziek melden als hij dat zelf niet kan.",
           "punten": [
-            "Testgegevens: testmedewerker C uit je team, die nu niet ziek is",
-            "Stap 1: log in als leidinggevende",
-            "Stap 2: meld testmedewerker C ziek (overig verzuim)",
-            "Stap 3: leg via Ziekteverloop een gedeeltelijk herstel vast",
-            "Stap 4: meld C beter",
-            "Stap 5: controleer het verzuimoverzicht van C",
-            "Verwachte uitkomst: het verzuim staat geregistreerd met de juiste data en het juiste verloop; HR heeft de ziek- en betermelding ter info gekregen"
+            "Testgegevens: een medewerker uit je team die nu niet ziek is; kies hem zelf",
+            "Situatie: de medewerker belt dat hij ziek is en zelf niet in AFAS kan",
+            "Stap 1: meld hem als leidinggevende ziek (overig verzuim)",
+            "Verwachte uitkomst: het verzuim staat geregistreerd met de juiste datum en HR heeft de ziekmelding ter info ontvangen"
           ],
-          "tip": "Leg als leidinggevende geen medische informatie vast."
+          "tip": "Normaal melden medewerkers zich zelf ziek en beter, in InSite of Pocket; jij en HR krijgen dan een taak ter info. Het ziekteverloop past HR aan. Leg geen medische informatie vast."
         },
         {
           "id": "lo4",
-          "titel": "Opdracht 4 · Wijzigingen starten en ondertekenen",
-          "intro": "Proces: doorstroom. Doel: als teamleader een functiewijziging, roosterwijzigingen en een contractverlenging starten, en als craft leader een document ondertekenen.",
+          "titel": "Opdracht 5 · Wijzigingen bekijken en starten",
+          "intro": "Proces: doorstroom. Doel: weten welke wijzigingen je als leidinggevende zelf start, en er één starten.",
           "punten": [
-            "Testgegevens: testmedewerker D uit je team, met een contract dat binnenkort afloopt; voor craft leaders ligt een document klaar ter ondertekening",
-            "Stap 1: log in als teamleader",
-            "Stap 2: start een functiewijziging voor testmedewerker D",
-            "Stap 3: start een roosterwijziging voor D waarbij alleen de thuiswerkdagen wijzigen",
-            "Stap 4: start een roosterwijziging voor D waarbij het aantal uren wijzigt",
-            "Stap 5: open de taak Beoordelen aflopend contract en kies Contract verlengen",
-            "Stap 6: log in als craft leader en onderteken het klaargezette document",
-            "Verwachte uitkomst: de functiewijziging, de urenwijziging en de contractverlenging staan bij HR admin; de wijziging van alleen de thuiswerkdagen ligt bij de leidinggevende; het document is ondertekend door de craft leader en ligt bij de medewerker"
+            "Testgegevens: een medewerker uit je team",
+            "Stap 1: open de wijzigingen die je zelf start: functie of afdeling wijzigen, salaris wijzigen en contract verlengen",
+            "Stap 2: bekijk per wijziging welke gegevens je invult",
+            "Stap 3: start een functie- of afdelingswijziging voor een medewerker uit je team",
+            "Verwachte uitkomst: je weet welke wijzigingen je zelf start en wat je daarvoor nodig hebt; de functie- of afdelingswijziging staat ter beoordeling bij HR admin"
           ],
-          "tip": "Na jou beoordelen HR admin, HR lead (controle document) en de CFO; daarna ondertekenen de craft leader en de medewerker. Bij een gelijk aantal uren gaat een roosterwijziging automatisch door."
+          "tip": "Na jou beoordelen HR admin, HR lead (controle document) en de CFO; daarna ondertekenen de craft leader en de medewerker."
         },
         {
           "id": "lo5",
-          "titel": "Opdracht 5 · Uit dienst melden",
-          "intro": "Proces: uitstroom. Doel: een medewerker uit dienst melden en een opzegging van een medewerker beoordelen.",
+          "titel": "Opdracht 6 · Uit dienst",
+          "intro": "Proces: uitstroom. Doel: een opzegging van een medewerker beoordelen, en zelf een medewerker uit dienst melden.",
           "punten": [
-            "Testgegevens: testmedewerker E uit je team, en testmedewerker F die zelf een opzegging heeft ingestuurd",
-            "Stap 1: log in als leidinggevende",
-            "Stap 2: meld testmedewerker E uit dienst",
-            "Stap 3: beoordeel de opzegging van testmedewerker F en keur deze goed",
-            "Verwachte uitkomst: de uitdienstmelding van E staat ter beoordeling bij HR admin; de opzegging van F staat na jouw akkoord bij HR admin"
+            "Testgegevens: de opzegging die een medewerker uit je team heeft ingestuurd, en een andere medewerker uit je team",
+            "Stap 1: beoordeel de opzegging van de medewerker en keur deze goed",
+            "Stap 2: meld een andere medewerker uit dienst, alsof het vertrek uitgaat van de werkgever",
+            "Verwachte uitkomst: de opzegging staat na jouw akkoord bij HR admin; jouw uitdienstmelding staat ter beoordeling bij HR admin"
           ],
-          "tip": "Daarna volgen HR admin, HR lead, CFO en de ondertekening door craft leader en medewerker. Na afloop start HR het exitgesprek en krijg jij een taak ter info."
+          "tip": "Normaal meldt de medewerker zich zelf uit dienst en beoordeel jij de opzegging. Daarna volgen HR admin, HR lead, CFO en de ondertekening. Na afloop start HR het exitgesprek en krijg jij een taak ter info."
         }
       ]
     }
