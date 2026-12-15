@@ -197,30 +197,30 @@ window.TRAINING_CONFIG = {
             "Testgegevens: een medewerker naar keuze met een tijdelijk contract; de trainer heeft een signaal einde contract klaargezet",
             "Stap 1: open de taak Beoordelen aflopend contract en kies voor verlengen",
             "Stap 2: beoordeel als HR-admin de nieuwe einddatum en contractgegevens",
-            "Stap 3: de trainer doet de controle van het document als HR-lead, het akkoord als CFO en de ondertekening als Craft Leader en medewerker",
-            "Stap 4: controleer in Profit de nieuwe contractregel en in het dossier het document",
+            "Stap 3: de trainer doet de controle van het document als HR-lead en het akkoord als CFO; de ondertekening slaan we vandaag over",
+            "Stap 4: controleer dat het document klaarstaat ter ondertekening bij de Craft Leader",
             "Stap 5: herhaal bij een tweede medewerker, nu met een contract voor onbepaalde tijd",
-            "Verwachte uitkomst: beide medewerkers hebben een nieuwe contractregel met de juiste ingangsdatum, en het ondertekende document staat in het dossier"
+            "Verwachte uitkomst: beide verlengingen zijn akkoord bij de CFO en het document staat klaar ter ondertekening"
           ],
           "afas": [
             "InSite / HRM: taken Personeelsadministratie",
             "HRM / Medewerker / Medewerker (tabblad Contract)"
           ],
-          "tip": "Een verlenging is een nieuwe contractregel binnen hetzelfde dienstverband, geen nieuw dienstverband. Bij een nieuwe contractregel maakt Profit automatisch een nieuwe salarisregel aan."
+          "tip": "Na ondertekening door Craft Leader en medewerker komt de nieuwe contractregel vanzelf in Profit, binnen hetzelfde dienstverband. Profit maakt er dan automatisch een nieuwe salarisregel bij."
         },
         {
           "id": "ho3",
           "titel": "Opdracht 3 · Rooster en functie wijzigen",
-          "intro": "Proces: doorstroom. Doel: een rooster- en een functiewijziging beoordelen en controleren dat ze goed in Profit staan.",
+          "intro": "Proces: doorstroom. Doel: een rooster- en een functiewijziging beoordelen tot ze klaarstaan voor ondertekening.",
           "punten": [
             "Testgegevens: twee medewerkers naar keuze; de trainer heeft voor de een een roosterwijziging en voor de ander een functiewijziging klaargezet",
             "Stap 1: beoordeel de roosterwijziging als HR-admin",
-            "Stap 2: volg de verdere route tot en met de ondertekening (de trainer doet de stappen van HR-lead, CFO en Craft Leader)",
-            "Stap 3: controleer in Profit de nieuwe roosterregel",
-            "Stap 4: doe hetzelfde voor de functiewijziging en controleer de nieuwe functieregel",
+            "Stap 2: volg de route tot aan de ondertekening (de trainer doet de stappen van HR-lead en CFO)",
+            "Stap 3: controleer dat het document klaarstaat ter ondertekening",
+            "Stap 4: doe hetzelfde voor de functiewijziging",
             "Bespreekpunt: een roosterwijziging met hetzelfde aantal uren wordt automatisch goedgekeurd; alleen andere thuiswerkdagen beoordeelt de leidinggevende",
             "Bespreekpunt: andere taken uit selfservice die bij HR binnenkomen, zoals een adreswijziging en een werkgeversverklaring",
-            "Verwachte uitkomst: de nieuwe rooster- en functieregel staan met de juiste ingangsdatum in Profit en het document staat in het dossier"
+            "Verwachte uitkomst: beide wijzigingen zijn akkoord bij de CFO en staan klaar ter ondertekening; een roosterwijziging met hetzelfde aantal uren staat direct in Profit"
           ],
           "afas": [
             "InSite / HRM: taken Personeelsadministratie",
@@ -309,11 +309,11 @@ window.TRAINING_CONFIG = {
           "punten": [
             "Testgegevens: een medewerker naar keuze, een andere dan in de eerdere opdrachten; de trainer heeft een uitdienstmelding klaargezet",
             "Stap 1: beoordeel de uitdienstmelding als HR-admin; let op de reden (bij Overig is een toelichting verplicht)",
-            "Stap 2: volg de route tot en met de ondertekening (de trainer doet de stappen van HR-lead, CFO en Craft Leader)",
-            "Stap 3: pak de taak voor het exitgesprek op, start het profiel Exitgesprek en upload een verslag",
-            "Stap 4: start de transitievergoeding, of controleer dat de uitdienst-workflow hem heeft gestart, en volg de taak naar CFO en salarisverwerking",
+            "Stap 2: volg de route tot aan de ondertekening (de trainer doet de stappen van HR-lead en CFO)",
+            "Stap 3: start zelf het profiel Exitgesprek en upload een verslag (normaal krijg je hiervoor een taak na de ondertekening)",
+            "Stap 4: start de transitievergoeding en volg de taak naar CFO en salarisverwerking",
             "Stap 5: beëindig de koppeling met de leaseauto of leasefiets per de datum uit dienst",
-            "Verwachte uitkomst: de medewerker staat uit dienst, het exitgesprek en het uitdienstdocument staan in het dossier, de transitievergoeding is gestart en het vervoermiddel is ontkoppeld"
+            "Verwachte uitkomst: de uitdienstmelding staat klaar ter ondertekening, het exitgesprek staat in het dossier, de transitievergoeding is gestart en het vervoermiddel is ontkoppeld"
           ],
           "afas": [
             "InSite / HRM: uit dienst melden",
