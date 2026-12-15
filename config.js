@@ -12,6 +12,7 @@ window.TRAINING_CONFIG = {
 
   /* Trainingen, sessies (datum JJJJ-MM-DD, dagdeel "overdag" of "avond", start "UU:MM") en onderdelen.
      Deelnemers kunnen een sessie openen vanaf de starttijd tot het eind van die dag. Trainers altijd.
+     Met "nieuwDicht": true bij een sessie kunnen alleen deelnemers die de sessie al eerder openden er nog in.
      Per onderdeel mogelijk: titel, duur (minuten), intro, punten [..], afas [menupaden], tip.
      Per training mogelijk: links [{titel, url, toelichting}], bovenaan de trainingspagina getoond.
      Wijzig een id niet meer zodra er feedback op is gegeven. */
@@ -165,7 +166,8 @@ window.TRAINING_CONFIG = {
           "id": "hr",
           "datum": "2026-12-15",
           "dagdeel": "overdag",
-          "start": "09:00"
+          "start": "09:00",
+          "nieuwDicht": true
         }
       ],
       "onderdelen": [

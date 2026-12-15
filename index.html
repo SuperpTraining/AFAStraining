@@ -230,10 +230,17 @@ const sesStart=sid=>{const{s}=SES[sid],[y,m,d]=s.datum.split('-').map(Number),[h
 const sesEnd=sid=>{const[y,m,d]=SES[sid].s.datum.split('-').map(Number);return new Date(y,m-1,d+1)};
 const hhmm=dt=>dt.getHours()+':'+String(dt.getMinutes()).padStart(2,'0');
 const isOver=sid=>new Date()>=sesEnd(sid);
-const CLOSED={},DICHT='__dicht';
+const CLOSED={},DICHT='__dicht',NIEUW={},NWDICHT='__nieuw';
 const isClosed=sid=>!!CLOSED[sid];
-const isLocked=sid=>{if(canSee())return false;if(isClosed(sid))return true;const n=new Date();return n<sesStart(sid)||n>=sesEnd(sid)};
-const lockTxt=sid=>{if(isClosed(sid))return'Afgesloten';if(isOver(sid))return'Afgelopen';const st=sesStart(sid);return SES[sid].s.datum===TODAY?'Opent vandaag om '+hhmm(st):'Opent '+dP(SES[sid].s.datum).kort+' om '+hhmm(st)};
+/* gesloten voor nieuwe deelnemers: via de trainersknop of "nieuwDicht": true bij de sessie in config.js */
+const isNieuwDicht=sid=>!!NIEUW[sid]||!!SES[sid].s.nieuwDicht;
+const cfgNieuwDicht=sid=>!!SES[sid].s.nieuwDicht;
+const isJoined=sid=>{if(!me)return false;if((LS.get('nstr-joined',[])||[]).includes(sid))return true;const tr=SES[sid].t.id;
+  return store.rows('deelnemers',tr).some(r=>r.ses===sid&&!r.trainer&&(r.pid===me.pid||norm(r.naam)===norm(me.naam)))};
+const markJoined=sid=>{const a=LS.get('nstr-joined',[])||[];if(!a.includes(sid)){a.push(sid);LS.set('nstr-joined',a)}};
+const nieuwBlok=sid=>isNieuwDicht(sid)&&!isJoined(sid);
+const isLocked=sid=>{if(canSee())return false;if(isClosed(sid))return true;const n=new Date();if(n<sesStart(sid)||n>=sesEnd(sid))return true;return nieuwBlok(sid)};
+const lockTxt=sid=>{if(isClosed(sid))return'Afgesloten';if(!isOver(sid)&&new Date()>=sesStart(sid)&&nieuwBlok(sid))return'Gesloten voor nieuwe deelnemers';if(isOver(sid))return'Afgelopen';const st=sesStart(sid);return SES[sid].s.datum===TODAY?'Opent vandaag om '+hhmm(st):'Opent '+dP(SES[sid].s.datum).kort+' om '+hhmm(st)};
 const sesLbl=sid=>{const{s}=SES[sid],p=dP(s.datum);return p.kort+(s.dagdeel==='avond'?' (avond)':'')};
 const ini=n=>String(n||'?').trim().split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 const TYPES={vraag:'Vraag',opmerking:'Opmerking',verbeter:'Verbeterpunt'};
@@ -305,9 +312,11 @@ function applyInhoud(t,doc){const list=doc?cleanOnd(doc.onderdelen):[];
   if(!$('#start').hidden)renderStart();
   if(D&&D.trs.includes(t.id)&&!D.afh)renderDag();
   if(V&&V.t===t){if(ondIdx(V.ond)<0)V.ond=t.onderdelen[0]?.id;renderArt();renderData();if(V.tab==='inhoud')edRemote()}}
-CFG.trainingen.forEach(t=>store.sub('besproken',t.id,rows=>{let ch=false;t.sessies.forEach(x=>{const r=rows.find(b=>b.ses===x.id&&b.ond===DICHT);if(!!r!==!!CLOSED[x.id])ch=true;if(r)CLOSED[x.id]=r;else delete CLOSED[x.id]});if(ch)closedChanged()},()=>{}));
+CFG.trainingen.forEach(t=>store.sub('besproken',t.id,rows=>{let ch=false;t.sessies.forEach(x=>{[[DICHT,CLOSED],[NWDICHT,NIEUW]].forEach(([k,M])=>{const r=rows.find(b=>b.ses===x.id&&b.ond===k);if(!!r!==!!M[x.id])ch=true;if(r)M[x.id]=r;else delete M[x.id]})});if(ch)closedChanged()},()=>{}));
+CFG.trainingen.forEach(t=>store.sub('deelnemers',t.id,()=>{if(!$('#start').hidden&&me&&!canSee()&&t.sessies.some(x=>isNieuwDicht(x.id))){renderTiles();renderHead(null)}},()=>{}));
 function closedChanged(){if(!$('#start').hidden){renderTiles();renderHead(null)}
   if(V&&!canSee()&&isClosed(V.sid)){toast(V.t.titel+' is afgesloten. Je kunt geen feedback meer geven.');location.hash='';return}
+  if(V&&!canSee()&&nieuwBlok(V.sid)){toast(V.t.titel+' is gesloten voor nieuwe deelnemers.');location.hash='';return}
   if(V)renderSide()}
 CFG.trainingen.forEach(t=>store.sub('inhoud',t.id,rows=>applyInhoud(t,rows.find(r=>r.id===t.id)),()=>{}));
 /* ---------- kopbalk ---------- */
@@ -337,7 +346,7 @@ function renderTiles(){
   $('#tiles').innerHTML=ORDER.map(sid=>{const{t,s}=SES[sid],p=dP(s.datum),td=s.datum===TODAY,past=isOver(sid),lk=isLocked(sid),fut=new Date()<sesStart(sid),tag=lk?'div':'a';
     return`<${tag} class="card tile${td?' today':''}${lk?' locked':''}"${lk?' aria-disabled="true"':` href="#${esc(sid)}" data-sid="${esc(sid)}"`}><div class="cal"><i>${esc(p.wd)}</i><b>${p.dag}</b><small>${esc(p.mnd)}</small></div>
     <h3>${esc(t.titel)}</h3><p>${esc(t.doelgroep)}${s.dagdeel==='avond'?', avondsessie':''}</p>
-    <div class="chips">${lk?'<span class="chip">'+esc(lockTxt(sid))+'</span>':''}${!lk&&!canSee()?'<span class="chip ok">Nu open</span>':''}${canSee()&&isClosed(sid)?'<span class="chip bad">Afgesloten</span>':''}${canSee()&&fut&&!isClosed(sid)?'<span class="chip warn">Deelnemers vanaf '+esc(hhmm(sesStart(sid)))+'</span>':''}${canSee()&&past&&!isClosed(sid)?'<span class="chip">Afgelopen</span>':''}${td&&!past?'<span class="chip cy">Vandaag</span>':''}<span class="chip">${t.onderdelen.length} onderdelen</span>${t.sessies.length>1?'<span class="chip">sessie '+(t.sessies.indexOf(s)+1)+' van '+t.sessies.length+'</span>':''}</div></${tag}>`}).join('');
+    <div class="chips">${lk?'<span class="chip">'+esc(lockTxt(sid))+'</span>':''}${!lk&&!canSee()?'<span class="chip ok">Nu open</span>':''}${canSee()&&isClosed(sid)?'<span class="chip bad">Afgesloten</span>':''}${canSee()&&!isClosed(sid)&&!past&&isNieuwDicht(sid)?'<span class="chip warn">Alleen al aangemelde deelnemers</span>':''}${canSee()&&fut&&!isClosed(sid)?'<span class="chip warn">Deelnemers vanaf '+esc(hhmm(sesStart(sid)))+'</span>':''}${canSee()&&past&&!isClosed(sid)?'<span class="chip">Afgelopen</span>':''}${td&&!past?'<span class="chip cy">Vandaag</span>':''}<span class="chip">${t.onderdelen.length} onderdelen</span>${t.sessies.length>1?'<span class="chip">sessie '+(t.sessies.indexOf(s)+1)+' van '+t.sessies.length+'</span>':''}</div></${tag}>`}).join('');
 }
 $('#regBox').addEventListener('submit',e=>{if(e.target.id!=='rForm')return;e.preventDefault();const cl=v=>v.trim().replace(/\s+/g,' ');const vn=cl($('#rVn').value),an=cl($('#rAn').value);
   if(!vn){$('#rHint').textContent='Vul je voornaam in.';$('#rVn').focus();return}
@@ -374,7 +383,7 @@ async function openSession(sid){
     if(!cache){my.seen.add(c);if(my.seen.size===5){my.load=false;my.stale=false;clearTimeout(my.timer)}if(c==='deelnemers')regCheck(rows)}
     renderData()},e=>{if(V!==my)return;my.load=false;my.err=true;clearTimeout(my.timer);renderState()})));
 }
-function regCheck(rows){if(V.reg||store.ro||me.kijker)return;V.reg=true;const id=V.sid+'~'+me.pid,r=rows.find(x=>x.id===id);
+function regCheck(rows){if(V.reg||store.ro||me.kijker)return;if(!canSee()&&(isClosed(V.sid)||nieuwBlok(V.sid)))return;V.reg=true;if(!me.trainer)markJoined(V.sid);const id=V.sid+'~'+me.pid,r=rows.find(x=>x.id===id);
   if(!r||r.naam!==me.naam||(r.afd||'')!==(me.afd||'')||!!r.trainer!==!!me.trainer)save(()=>store.put('deelnemers',id,{tr:V.t.id,ses:V.sid,pid:me.pid,voornaam:me.voornaam,achternaam:me.achternaam,naam:me.naam,afd:me.afd||'',trainer:!!me.trainer,ts:now()}))}
 const ondIdx=id=>V.t.onderdelen.findIndex(o=>o.id===id);
 const curOnd=()=>V.t.onderdelen[ondIdx(V.ond)];
@@ -396,8 +405,11 @@ function renderState(){const el=$('#state');let t='',w=false;
   el.textContent=t;el.hidden=!t;el.className='state'+(w?' warn':'')}
 function renderSide(){const on=V.t.onderdelen,hu=huidig(),cnt={};scopeFb().forEach(f=>cnt[f.ond]=(cnt[f.ond]||0)+1);
   const cl=isClosed(V.sid),sc=$('#sClose');sc.hidden=!me.trainer;
+  const nw=isNieuwDicht(V.sid),nwCfg=cfgNieuwDicht(V.sid);
   if(me.trainer)sc.innerHTML=cl?`<p><span class="chip bad">Afgesloten</span> Deelnemers kunnen deze training niet meer openen en geen feedback meer geven.</p><button class="btn sec" data-close="open">Weer openzetten</button>`
-    :`<p class="muted">Klaar met de training? Sluit hem af, dan komt er geen feedback meer bij.</p><button class="btn sec" data-close="dicht">Training afsluiten</button>`;
+    :(nw?`<p><span class="chip warn">Gesloten voor nieuwe deelnemers</span> Wie de training al heeft geopend, kan verder. Nieuwe deelnemers komen er niet meer in.</p>`+(nwCfg?'<p class="small muted">Ingesteld in config.js.</p>':`<button class="btn sec" data-close="nwopen">Weer open voor nieuwe deelnemers</button>`)
+      :`<p class="muted">Geen nieuwe deelnemers meer? Wie al binnen is, kan dan gewoon verder.</p><button class="btn sec" data-close="nwdicht">Sluiten voor nieuwe deelnemers</button>`)
+    +`<p class="muted" style="margin-top:14px">Klaar met de training? Sluit hem af, dan komt er geen feedback meer bij.</p><button class="btn sec" data-close="dicht">Training afsluiten</button>`;
   const nd=on.filter(o=>isDone(o.id)).length;$('#pTxt').textContent=nd+' van '+on.length+' onderdelen besproken';$('#pBar').style.width=(on.length?nd/on.length*100:0)+'%';
   $('#onds').innerHTML=on.map((o,i)=>{const d=isDone(o.id);return`<button class="on" data-ond="${esc(o.id)}"${o.id===V.ond?' aria-current="true"':''}><span class="nr${d?' ok':''}">${d?'✓':i+1}</span><span>${esc(o.titel)}${hu&&hu.ond===o.id?'<em class="live">nu</em>':''}</span>${cnt[o.id]?'<span class="cnt">'+cnt[o.id]+'</span>':'<span></span>'}</button>`}).join('')}
 function renderArt(){const o=curOnd(),i=ondIdx(V.ond),n=V.t.onderdelen.length;
@@ -506,9 +518,9 @@ function tsv(){const t=V.t,c=v=>String(v??'').replace(/[\t\r\n]+/g,' ');
 
 /* ---------- acties ---------- */
 document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b||!V||!canSee()||(b.dataset.tab==='inhoud'&&!me.trainer))return;V.tab=b.dataset.tab;V.edit=V.afh=null;renderAll()});
-$('#sClose').addEventListener('click',async e=>{const b=e.target.closest('[data-close]');if(!b||!V||!me.trainer)return;const id=V.sid+'~'+DICHT;b.disabled=true;
-  const ok=await save(()=>b.dataset.close==='dicht'?store.trainer('set','besproken',id,{tr:V.t.id,ses:V.sid,ond:DICHT,naam:me.naam,ts:now()},V.t.id):store.trainer('del','besproken',id,null,V.t.id));
-  if(ok)toast(b.dataset.close==='dicht'?'Training afgesloten voor deelnemers':'Training weer open voor deelnemers');b.disabled=false});
+$('#sClose').addEventListener('click',async e=>{const b=e.target.closest('[data-close]');if(!b||!V||!me.trainer)return;const a=b.dataset.close,nw=a==='nwdicht'||a==='nwopen',k=nw?NWDICHT:DICHT,id=V.sid+'~'+k,zet=a==='dicht'||a==='nwdicht';b.disabled=true;
+  const ok=await save(()=>zet?store.trainer('set','besproken',id,{tr:V.t.id,ses:V.sid,ond:k,naam:me.naam,ts:now()},V.t.id):store.trainer('del','besproken',id,null,V.t.id));
+  if(ok)toast({dicht:'Training afgesloten voor deelnemers',open:'Training weer open voor deelnemers',nwdicht:'Gesloten voor nieuwe deelnemers',nwopen:'Weer open voor nieuwe deelnemers'}[a]);b.disabled=false});
 $('#onds').addEventListener('click',e=>{const b=e.target.closest('[data-ond]');if(b)goOnd(b.dataset.ond)});
 $('#app').addEventListener('click',async e=>{const g=e.target.closest('[data-go]');if(g){goOnd(g.dataset.go);return}
   const b=e.target.closest('[data-act],[data-beg],[data-type]');if(!b||!V)return;if(me.kijker&&!(b.dataset.act==='copy'))return;const id=b.dataset.id,A=b.dataset.act;
