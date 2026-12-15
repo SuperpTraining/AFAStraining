@@ -335,25 +335,6 @@ window.TRAINING_CONFIG = {
             "HRM / Medewerker / Medewerker"
           ],
           "tip": "Laat het nieuwe dienstverband aansluiten op de datum uit dienst bij de oude werkgever, zodat er geen gat ontstaat."
-        },
-        {
-          "id": "ho11",
-          "titel": "Opdracht 10 · Overzichten",
-          "intro": "Proces: rapportage. Doel: weten waar je de overzichten van verlofsaldi, verzuim en leaseauto's vindt, en wat ze laten zien.",
-          "punten": [
-            "Testgegevens: geen; je bekijkt de overzichten voor de hele groep of een werkgever naar keuze",
-            "Stap 1: open het overzicht van de verlofsaldi en zoek een medewerker uit de eerdere opdrachten op",
-            "Stap 2: open het verzuimoverzicht en zoek het verzuim uit opdracht 7 terug",
-            "Stap 3: open het overzicht van de leaseauto's en zoek de koppelingen uit opdracht 5 terug",
-            "Stap 4: filter of selecteer op een werkgever en een eenheid",
-            "Verwachte uitkomst: je vindt elk overzicht terug en ziet je eigen mutaties van vandaag erin"
-          ],
-          "afas": [
-            "InSite / HRM: overzichten verlof en verzuim (controleren)",
-            "InSite / Personeelsadministratie / Mobiliteit (controleren)",
-            "Profit: analyses verlof en verzuim (controleren)"
-          ],
-          "tip": "Bespreek welke overzichten je wekelijks of maandelijks wilt bekijken."
         }
       ]
     },
