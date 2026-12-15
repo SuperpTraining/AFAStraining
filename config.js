@@ -321,16 +321,15 @@ window.TRAINING_CONFIG = {
         },
         {
           "id": "ho9",
-          "titel": "Opdracht 9 · Overstap naar een andere werkgever (plenair)",
-          "intro": "Proces: instroom en uitstroom samen. Doel: een medewerker laten overstappen naar een andere werkgever binnen de groep. Iedereen start zelf een overstap; één ervan handelen we samen af.",
+          "titel": "Opdracht 9 · Overstap naar een andere werkgever (demo)",
+          "intro": "Proces: instroom en uitstroom samen. Doel: zien hoe een medewerker overstapt naar een andere werkgever binnen de groep. De trainer laat dit zien; je doet het niet zelf.",
           "punten": [
-            "Testgegevens: ieder een eigen medewerker naar keuze die nog in dienst is, een andere dan in de eerdere opdrachten",
-            "Stap 1: start in InSite het onboarden bij de nieuwe werkgever voor jouw medewerker",
-            "Stap 2: zie dat AFAS herkent dat de medewerker al bestaat en eerst een uitdienstmelding voor het huidige dienstverband aanmaakt",
-            "Stap 3: samen handelen we één van de opgestarte flows af: eerst de uitdienstmelding, zoals in opdracht 8",
-            "Stap 4: daarna ronden we samen het onboarden bij de nieuwe werkgever af, zoals in opdracht 1",
-            "Stap 5: we controleren in Profit dat het oude dienstverband is beëindigd en het nieuwe aansluitend begint",
-            "Verwachte uitkomst: de medewerker heeft één beëindigd dienstverband bij de oude werkgever en een nieuw dienstverband bij de nieuwe werkgever, zonder gat ertussen"
+            "Testgegevens: geen; de trainer gebruikt een eigen testmedewerker",
+            "Stap 1: de trainer start in InSite het onboarden bij de nieuwe werkgever, voor een medewerker die al in dienst is",
+            "Stap 2: AFAS herkent de medewerker en maakt eerst een uitdienstmelding voor het huidige dienstverband aan",
+            "Stap 3: de trainer laat zien hoe je die uitdienstmelding afhandelt, zoals in opdracht 8",
+            "Stap 4: daarna loopt het onboarden bij de nieuwe werkgever verder, zoals in opdracht 1",
+            "Wat je ziet: bij een overstap begint AFAS met een uitdienstmelding; het nieuwe dienstverband sluit aan op de datum uit dienst, zonder gat"
           ],
           "afas": [
             "InSite / HRM: onboarden starten",
