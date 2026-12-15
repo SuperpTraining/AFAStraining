@@ -252,15 +252,14 @@ window.TRAINING_CONFIG = {
         {
           "id": "ho5",
           "titel": "Opdracht 5 · Leaseauto en leasefiets",
-          "intro": "Proces: mobiliteit. Doel: een vervoermiddel aanmaken, aan een medewerker koppelen en wisselen, en de bijtelling en eigen bijdrage controleren.",
+          "intro": "Proces: mobiliteit. Doel: een vervoermiddel aanmaken, aan een medewerker koppelen en wisselen. De bijtelling en eigen bijdrage controleren hoort bij de payroll en doen we vandaag niet.",
           "punten": [
             "Testgegevens: een medewerker naar keuze, een leaseauto en een leasefiets die je zelf aanmaakt",
             "Stap 1: maak in InSite een leaseauto aan bij de leasemaatschappij van de werkgever van de medewerker",
             "Stap 2: koppel de leaseauto aan de medewerker met een ingangsdatum",
-            "Stap 3: controleer de bijtelling en de eigen bijdrage",
-            "Stap 4: wissel de medewerker naar een andere leaseauto: beëindig de oude koppeling en koppel de nieuwe",
-            "Stap 5: maak een leasefiets aan en koppel die aan een medewerker; controleer ook hier de bijtelling",
-            "Verwachte uitkomst: de medewerker heeft op elk moment één gekoppelde leaseauto zonder overlap, en bijtelling en eigen bijdrage kloppen"
+            "Stap 3: wissel de medewerker naar een andere leaseauto: beëindig de oude koppeling en koppel de nieuwe",
+            "Stap 4: maak een leasefiets aan en koppel die aan een medewerker",
+            "Verwachte uitkomst: de medewerker heeft op elk moment één gekoppelde leaseauto zonder overlap, en de leasefiets is gekoppeld"
           ],
           "afas": [
             "InSite / Personeelsadministratie / Mobiliteit (controleren)",
