@@ -449,33 +449,21 @@ window.TRAINING_CONFIG = {
           "tip": "Ook intrekkingen en verlofreeksen komen bij jou of je vervanger ter beoordeling."
         },
         {
-          "id": "lo3",
-          "titel": "Opdracht 4 · Een medewerker ziek melden",
-          "intro": "Proces: verzuim. Doel: een medewerker ziek melden als hij dat zelf niet kan.",
-          "punten": [
-            "Testgegevens: een medewerker uit je team die nu niet ziek is; kies hem zelf",
-            "Situatie: de medewerker belt dat hij ziek is en zelf niet in AFAS kan",
-            "Stap 1: meld hem als leidinggevende ziek (overig verzuim)",
-            "Verwachte uitkomst: het verzuim staat geregistreerd met de juiste datum en HR heeft de ziekmelding ter info ontvangen"
-          ],
-          "tip": "Normaal melden medewerkers zich zelf ziek en beter, in InSite of Pocket; jij en HR krijgen dan een taak ter info. Het ziekteverloop past HR aan. Leg geen medische informatie vast."
-        },
-        {
           "id": "lo4",
-          "titel": "Opdracht 5 · Wijzigingen bekijken en starten",
-          "intro": "Proces: doorstroom. Doel: weten welke wijzigingen je als leidinggevende zelf start, en er één starten.",
+          "titel": "Opdracht 4 · Mutaties bekijken en starten",
+          "intro": "Proces: doorstroom. Doel: weten welke mutaties je als leidinggevende zelf start, en er één starten.",
           "punten": [
             "Testgegevens: een medewerker uit je team",
-            "Stap 1: open de wijzigingen die je zelf start: functie of afdeling wijzigen, salaris wijzigen en contract verlengen",
-            "Stap 2: bekijk per wijziging welke gegevens je invult",
+            "Stap 1: open de mutaties die je zelf start: functie of afdeling wijzigen, salaris wijzigen en contract verlengen",
+            "Stap 2: bekijk per mutatie welke gegevens je invult",
             "Stap 3: start een functie- of afdelingswijziging voor een medewerker uit je team",
-            "Verwachte uitkomst: je weet welke wijzigingen je zelf start en wat je daarvoor nodig hebt; de functie- of afdelingswijziging staat ter beoordeling bij HR admin"
+            "Verwachte uitkomst: je weet welke mutaties je zelf start en wat je daarvoor nodig hebt; de functie- of afdelingswijziging staat ter beoordeling bij HR admin"
           ],
           "tip": "Na jou beoordelen HR admin, HR lead (controle document) en de CFO; daarna ondertekenen de craft leader en de medewerker."
         },
         {
           "id": "lo5",
-          "titel": "Opdracht 6 · Uit dienst",
+          "titel": "Opdracht 5 · Uit dienst",
           "intro": "Proces: uitstroom. Doel: een opzegging van een medewerker beoordelen, en zelf een medewerker uit dienst melden.",
           "punten": [
             "Testgegevens: de opzegging die een medewerker uit je team heeft ingestuurd, en een andere medewerker uit je team",
