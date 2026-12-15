@@ -180,8 +180,8 @@ window.TRAINING_CONFIG = {
             "Stap 3: we beoordelen als HR-admin de persoonlijke gegevens en voeren de controle identiteitsverificatie uit",
             "Stap 4: we controleren dat de contactpersoon in noodgevallen en de verklaring loonheffing automatisch zijn goedgekeurd",
             "Stap 5: de trainer keurt goed als CFO; we volgen het maken en ondertekenen van de arbeidsovereenkomst",
-            "Stap 6: we controleren in Profit het contract, de functie, het rooster en het salaris",
-            "Verwachte uitkomst: de medewerker staat in Profit met contract, functie, rooster en salaris, en de arbeidsovereenkomst staat in het dossier"
+            "Stap 6: we controleren in Profit het contract, de functie en het rooster",
+            "Verwachte uitkomst: de medewerker staat in Profit met contract, functie en rooster, en de arbeidsovereenkomst staat in het dossier"
           ],
           "afas": [
             "InSite / HRM: onboarden starten en taken beoordelen",
@@ -235,11 +235,10 @@ window.TRAINING_CONFIG = {
           "punten": [
             "Testgegevens: een medewerker naar keuze; voor de uurbonus een medewerker van SynTouch of Interdobs",
             "Stap 1: vraag in InSite een salarisverhoging aan voor de medewerker en doorloop de aanvraag (de trainer doet eventuele goedkeuringsstappen)",
-            "Stap 2: controleer in Profit de nieuwe salarisregel met ingangsdatum",
-            "Stap 3: leg het mobiliteitsbudget vast als vaste looncomponent 5454",
-            "Stap 4: leg een uurbonus vast als variabele looncomponent voor één periode: 5461 bij SynTouch, 5502 bij Interdobs",
-            "Stap 5: leg een eenmalige bonus vast met looncomponent 305",
-            "Verwachte uitkomst: de nieuwe salarisregel staat in Profit en de looncomponenten staan bij de medewerker, met de juiste datum of periode"
+            "Stap 2: leg het mobiliteitsbudget vast als vaste looncomponent 5454",
+            "Stap 3: leg een uurbonus vast als variabele looncomponent voor één periode: 5461 bij SynTouch, 5502 bij Interdobs",
+            "Stap 4: leg een eenmalige bonus vast met looncomponent 305",
+            "Verwachte uitkomst: de salarisverhoging is aangevraagd en de looncomponenten staan bij de medewerker, met de juiste datum of periode"
           ],
           "afas": [
             "InSite / HRM: salaris wijzigen (controleren)",
