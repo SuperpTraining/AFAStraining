@@ -484,9 +484,10 @@ window.TRAINING_CONFIG = {
           "titel": "Opdracht 1 · Inloggen op InSite",
           "intro": "Proces: basis. Doel: inloggen op InSite, zodat je de rest van de avond kunt meedoen.",
           "punten": [
-            "Stap 1: klik bovenaan deze pagina op Open de InSite-testomgeving",
-            "Stap 2: heb je nog geen AFAS Online-account? Maak er dan een aan met je werkmailadres",
-            "Stap 3: log in",
+            "Stap 1: ben je nog ingelogd in een andere AFAS-omgeving? Log daar dan eerst helemaal uit, voordat je je registreert",
+            "Stap 2: klik bovenaan deze pagina op Open de InSite-testomgeving",
+            "Stap 3: heb je nog geen AFAS Online-account? Maak er dan een aan met je werkmailadres",
+            "Stap 4: log in en gebruik de Pocket-app voor de tweestapsverificatie",
             "Verwachte uitkomst: je bent ingelogd op InSite en ziet de pagina HRM voor leidinggevenden"
           ],
           "tip": "Lukt inloggen niet, meld het meteen bij de trainer. Na de livegang gaan inlogproblemen via service@superp.nl."
