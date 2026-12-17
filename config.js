@@ -493,17 +493,15 @@ window.TRAINING_CONFIG = {
         },
         {
           "id": "lo1",
-          "titel": "Opdracht 2 · Urenstaat beoordelen",
-          "intro": "Proces: van gewerkt uur tot betaalde factuur. Doel: als teamleader een urenstaat controleren, en afkeuren als de getekende urenstaat ontbreekt.",
+          "titel": "Opdracht 2 · Urenstaat boeken en beoordelen (demo)",
+          "intro": "Proces: van gewerkt uur tot betaalde factuur. Thijs laat dit zien: eerst hoe een medewerker uren boekt, daarna wat jij als teamleader ziet om goed te keuren. Je doet dit niet zelf.",
           "punten": [
-            "Testgegevens: een medewerker uit je team op een plaatsing met projectgroep Regie; zijn laatste urenstaat van de maand staat klaar",
-            "Stap 1: open als leidinggevende de urenstaat van die medewerker",
-            "Stap 2: controleer of de uren kloppen en op de juiste dagen staan",
-            "Stap 3: controleer of de onkosten terecht en compleet zijn",
-            "Stap 4: dit is de laatste urenstaat van de maand: controleer of de getekende urenstaat als bijlage is toegevoegd",
-            "Stap 5: neem een besluit en licht het toe",
-            "Bespreekpunt: wat gebeurt er met de factuur als deze urenstaat blijft liggen?",
-            "Verwachte uitkomst: je ziet dat de getekende urenstaat ontbreekt; de urenstaat is afgekeurd met die reden en staat terug bij de medewerker"
+            "Demo deel 1: zo boekt een medewerker uren en onkosten, en voegt hij bij de laatste urenstaat van de maand de getekende urenstaat toe",
+            "Demo deel 2: zo vind je als teamleader de urenstaat in je taken",
+            "Demo deel 3: dit controleer je: kloppen de uren en de dagen, zijn de onkosten terecht en compleet, is de getekende urenstaat bijgevoegd als de plaatsing dat vraagt",
+            "Demo deel 4: goedkeuren, of afkeuren met een toelichting zodat de urenstaat terug gaat naar de medewerker",
+            "Bespreekpunt: wat gebeurt er met de factuur als een urenstaat blijft liggen?",
+            "Verwachte uitkomst: je weet hoe uren geboekt worden en wat je controleert voordat je een urenstaat goedkeurt"
           ],
           "tip": "Bij projectgroep Regie en Intern beoordeelt de teamleader de urenstaat, bij Fixed Price, Sprints en SoW de interne projectleider. Daarna volgen, afhankelijk van het permissieschema, de Flex administratie en de klant."
         },
@@ -518,7 +516,7 @@ window.TRAINING_CONFIG = {
             "Stap 3: controleer of het verlof is geregistreerd en het saldo is bijgewerkt",
             "Verwachte uitkomst: het verlof staat geregistreerd, het saldo is bijgewerkt en de medewerker heeft een taak ter info ontvangen"
           ],
-          "tip": "Ook intrekkingen en verlofreeksen komen bij jou of je vervanger ter beoordeling."
+          "tip": "Ook intrekkingen en verlofreeksen komen bij jou of je vervanger ter beoordeling. Let op: commentaar toevoegen en op Bevestigen klikken keurt de aanvraag meteen goed."
         },
         {
           "id": "lo4",
@@ -528,7 +526,7 @@ window.TRAINING_CONFIG = {
             "Testgegevens: een medewerker uit je team",
             "Stap 1: open de mutaties die je zelf start: functie of afdeling wijzigen, salaris wijzigen en contract verlengen",
             "Stap 2: bekijk per mutatie welke gegevens je invult",
-            "Stap 3: start een functie- of afdelingswijziging voor een medewerker uit je team",
+            "Stap 3: start zelf een functie- of afdelingswijziging voor een medewerker uit je team en stuur hem in",
             "Verwachte uitkomst: je weet welke mutaties je zelf start en wat je daarvoor nodig hebt; de functie- of afdelingswijziging staat ter beoordeling bij HR admin"
           ],
           "tip": "Na jou beoordelen HR admin, HR lead (controle document) en de CFO; daarna ondertekenen de craft leader en de medewerker."
