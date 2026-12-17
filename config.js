@@ -535,12 +535,12 @@ window.TRAINING_CONFIG = {
         {
           "id": "lo5",
           "titel": "Opdracht 5 · Uit dienst (demo)",
-          "intro": "Proces: uitstroom. De trainer laat zien hoe je een opzegging van een medewerker beoordeelt, en hoe je zelf een medewerker uit dienst meldt. Je doet dit niet zelf.",
+          "intro": "Proces: uitstroom. De trainer laat zien hoe je als leidinggevende een opzegging van een medewerker beoordeelt en wat er daarna gebeurt. Je doet dit niet zelf.",
           "punten": [
             "Demo deel 1: de opzegging van een medewerker staat als taak klaar bij de leidinggevende, die hem beoordeelt en goedkeurt",
-            "Demo deel 2: de leidinggevende meldt zelf een medewerker uit dienst, als het vertrek uitgaat van de werkgever",
-            "Demo deel 3: wat er daarna gebeurt: HR admin, HR lead, CFO, de ondertekening en het exitgesprek",
-            "Na de demo weet je: waar je een opzegging van je team beoordeelt, hoe je zelf iemand uit dienst meldt en wat er daarna gebeurt"
+            "Demo deel 2: wat er daarna gebeurt: HR admin, HR lead, CFO, de ondertekening en het exitgesprek; jij krijgt een taak ter info",
+            "Goed om te weten: gaat het vertrek uit van de werkgever, dan meldt HR de medewerker uit dienst, niet de leidinggevende",
+            "Na de demo weet je: waar je een opzegging van je team beoordeelt en wat er daarna gebeurt"
           ],
           "tip": "Normaal meldt de medewerker zich zelf uit dienst en beoordeel jij de opzegging. Daarna volgen HR admin, HR lead, CFO en de ondertekening. Na afloop start HR het exitgesprek en krijg jij een taak ter info."
         }
