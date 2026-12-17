@@ -344,7 +344,14 @@ window.TRAINING_CONFIG = {
       "id": "backoffice",
       "titel": "Backoffice",
       "doelgroep": "Voor de backoffice",
-      "concept": true,
+      "links": [
+        {
+          "titel": "Open de InSite-testomgeving",
+          "url": "https://36410.insitetest.afas.online/test1/",
+          "toelichting": "Hier voer je de opdrachten uit."
+        }
+      ],
+      "concept": false,
       "sessies": [
         {
           "id": "backoffice",
@@ -355,28 +362,93 @@ window.TRAINING_CONFIG = {
       ],
       "onderdelen": [
         {
-          "id": "b1",
-          "titel": "Werken in AFAS Profit en InSite"
+          "id": "bo1",
+          "titel": "Opdracht 1 · Inloggen op InSite",
+          "intro": "Proces: basis. Doel: inloggen op InSite, zodat je de rest van de training kunt meedoen.",
+          "punten": [
+            "Stap 1: klik bovenaan deze pagina op Open de InSite-testomgeving",
+            "Stap 2: heb je nog geen AFAS Online-account? Maak er dan een aan met je werkmailadres",
+            "Stap 3: log in",
+            "Stap 4: controleer dat je de pagina’s en taken voor de backoffice ziet",
+            "Verwachte uitkomst: je bent ingelogd op InSite en kunt meedoen met de opdrachten"
+          ],
+          "tip": "Lukt inloggen niet, meld het meteen bij de trainer. Na de livegang gaan inlogproblemen via service@superp.nl."
         },
         {
-          "id": "b2",
-          "titel": "Relaties en opdrachtgevers"
+          "id": "bo2",
+          "titel": "Opdracht 2 · Verkooprelatie aanmaken",
+          "intro": "Proces: van klant tot factuur. Doel: een verkooprelatie vastleggen en met vier ogen laten beoordelen.",
+          "punten": [
+            "Testgegevens: naam Trainingsklant [nr tweetal] B.V., profiel Organisatie, betaaltermijn 14 dagen",
+            "Stap 1: persoon A stuurt een nieuwe verkooprelatie in met de testgegevens",
+            "Stap 2: kies het juiste profiel",
+            "Stap 3: persoon B zoekt de taak op en beoordeelt: klopt alles?",
+            "Stap 4: keur goed, of stuur terug met een opmerking",
+            "Stap 5: zoek de goedgekeurde verkooprelatie op en noteer het nummer",
+            "Verwachte uitkomst: een goedgekeurde verkooprelatie, die je in alle volgende opdrachten gebruikt"
+          ],
+          "tip": "Alleen de backoffice registreert verkooprelaties. Bij een betaaltermijn langer dan 30 dagen beoordeelt ook de CFO. Een bankrekening is bij het aanmaken niet nodig."
         },
         {
-          "id": "b3",
-          "titel": "Plaatsingen en opdrachten"
+          "id": "bo3",
+          "titel": "Opdracht 3 · Klantovereenkomst aanmaken",
+          "intro": "Proces: van klant tot factuur. Doel: een klantovereenkomst aanmaken met het juiste profiel en de juiste facturatie-instellingen.",
+          "punten": [
+            "Testgegevens: de verkooprelatie uit opdracht 2, administratie SUPERP TC, een profiel en cost center naar keuze (bijvoorbeeld STC-SAP SAP Core)",
+            "Stap 1: persoon B maakt een klantovereenkomst aan en kiest het profiel",
+            "Stap 2: koppel de verkooprelatie uit opdracht 2",
+            "Stap 3: vul administratie, cost center en de facturatie-instellingen in",
+            "Stap 4: vul een contact declaratie in",
+            "Stap 5: stuur in; persoon A beoordeelt en keurt goed",
+            "Verwachte uitkomst: een goedgekeurde klantovereenkomst met een nummer; noteer het voor opdracht 4"
+          ],
+          "tip": "Het profiel bepaalt hoe er gefactureerd wordt: Standaard is uurtje-factuurtje, Fixed price en Sprint gaan op termijn, SoW is een declaratiefactuur op uren. Het factuurvoorstel staat altijd aan; standaard is de lay-out met hoofdgroepering boekjaar, periode en medewerker, zonder specificatie."
         },
         {
-          "id": "b4",
-          "titel": "Urenverwerking"
+          "id": "bo4",
+          "titel": "Opdracht 4 · Plaatsing en prijsafspraak aanmaken",
+          "intro": "Proces: van klant tot factuur. Doel: een consultant plaatsen op de klantovereenkomst, met prijsafspraak en de verplichte vrije velden.",
+          "punten": [
+            "Testgegevens: de klantovereenkomst uit opdracht 3, een testmedewerker met werkgever SUPERP TC, functie Consultant, 40 uur per week, basistarief € 120 per uur",
+            "Stap 1: persoon A maakt een plaatsing aan op de klantovereenkomst uit opdracht 3",
+            "Stap 2: kies de medewerker en vul functie, omschrijving en uren per week in",
+            "Stap 3: vul contact plaatsing, contact declaratie en de vrije velden in: methode urenschrijven, soort medewerker en NEN / Niet-NEN",
+            "Stap 4: leg de prijsafspraak vast met het basistarief",
+            "Stap 5: stuur in; persoon B beoordeelt en keurt goed",
+            "Verwachte uitkomst: een goedgekeurde plaatsing waarop uren geboekt kunnen worden; die gebruik je in opdracht 6"
+          ],
+          "tip": "Cost center, NEN / Niet-NEN en soort medewerker komen direct in de journaalpost terecht. Ligt de werkgever in een ander label dan de klantovereenkomst, dan ontstaat er een IC-factuur, altijd tegen het verkooptarief."
         },
         {
-          "id": "b5",
-          "titel": "Facturatie"
+          "id": "bo5",
+          "titel": "Opdracht 5 · Inkooprelatie en inkoopplaatsing (ZZP)",
+          "intro": "Proces: van klant tot factuur, met een ZZP’er. Doel: een inkooprelatie en een inkoopplaatsing aanmaken onder dezelfde klantovereenkomst.",
+          "punten": [
+            "Testgegevens: een ZZP-medewerker per tweetal, betaalvoorwaarde 35 dagen, inkoopprijs € 90 per uur, verkooptarief € 120 per uur",
+            "Stap 1: persoon B maakt de inkooprelatie aan voor het bedrijf van de ZZP’er",
+            "Stap 2: maak een inkoopplaatsing op de klantovereenkomst uit opdracht 3",
+            "Stap 3: vul de vrije velden in: methode urenschrijven, soort medewerker en NEN / Niet-NEN",
+            "Stap 4: leg in de prijsafspraak de inkoopprijs en het verkooptarief vast",
+            "Stap 5: kies persoon A als verantwoordelijke en stuur in; A beoordeelt",
+            "Verwachte uitkomst: twee plaatsingen onder één klantovereenkomst: een gewone en een inkoopplaatsing"
+          ],
+          "tip": "De inkooprelatie wordt beoordeeld door Financieel management. De verantwoordelijke kiest of er een modelovereenkomst komt; dan volgt ondertekening door directie en ZZP’er. De ZZP’er stuurt geen factuur: AFAS maakt de inkoopfactuur (selfbilling)."
         },
         {
-          "id": "b6",
-          "titel": "Rapportages"
+          "id": "bo6",
+          "titel": "Opdracht 6 · Uren goedkeuren en factureren",
+          "intro": "Proces: van gewerkt uur tot factuur. Doel: uren door de goedkeuringsroute halen en via het declaratiefactuurvoorstel factureren.",
+          "punten": [
+            "Testgegevens: de plaatsing uit opdracht 4, 40 uur; verwacht bedrag 40 × € 120 = € 4.800 exclusief btw",
+            "Stap 1: boek uren op de plaatsing uit opdracht 4",
+            "Stap 2: keur de uren goed als leidinggevende",
+            "Stap 3: keur de uren goed als flexadministratie",
+            "Stap 4: maak het declaratiefactuurvoorstel",
+            "Stap 5: controleer: klopt de klant, het tarief, het aantal uren en de verzamelmethode?",
+            "Stap 6: maak de factuur en verstrek hem",
+            "Verwachte uitkomst: een factuur van € 4.800 exclusief btw aan je eigen trainingsklant"
+          ],
+          "tip": "Bij Regie en Intern beoordeelt de teamleader de uren, bij Fixed price, Sprint en SoW de interne projectleider. Het factuurvoorstel is de bak vóór de echte facturatie. Wijkt het bedrag af, controleer dan de plaatsing en de prijsafspraak."
         }
       ]
     },
